@@ -38,6 +38,16 @@ function getTransporter() {
             service:
                 "gmail",
 
+            /*
+                Some hosting environments (e.g. Render)
+                can resolve Gmail's SMTP server to an
+                IPv6 address that isn't actually routable
+                from the container, causing ENETUNREACH.
+                Forcing IPv4 avoids that entirely.
+            */
+            family:
+                4,
+
             auth: {
 
                 user:
