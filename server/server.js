@@ -10,6 +10,7 @@ const cors = require("cors");
 const session = require("express-session");
 const SQLiteStore = require("connect-sqlite3")(session);
 const path = require("path");
+const bcrypt = require("bcryptjs");
 
 
 /* =========================
@@ -18,6 +19,99 @@ const path = require("path");
 
 const db =
     require("./database/database.js");
+
+
+/* =========================
+   SEED FIRST ADMIN
+========================= */
+
+/*
+    On a brand new database (e.g. a fresh
+    deploy with no persisted data yet), there
+    are no admin accounts and no way to log in.
+
+    If the database has zero admins and
+    ADMIN_EMAIL / ADMIN_PASSWORD are set in
+    the environment, create that first admin
+    automatically. This only ever runs once —
+    as soon as one admin exists, it does nothing.
+*/
+
+(function seedFirstAdminIfNeeded() {
+
+    const adminCount =
+        db
+            .prepare(
+                "SELECT COUNT(*) AS count FROM admins"
+            )
+            .get()
+            .count;
+
+
+    if (adminCount > 0) {
+
+        return;
+
+    }
+
+
+    const adminEmail =
+        process.env.ADMIN_EMAIL;
+
+    const adminPassword =
+        process.env.ADMIN_PASSWORD;
+
+
+    if (
+        !adminEmail ||
+        !adminPassword ||
+        adminPassword.length < 8
+    ) {
+
+        console.log(
+            "No admin account exists yet, and " +
+            "ADMIN_EMAIL/ADMIN_PASSWORD are not " +
+            "set (or the password is too short) " +
+            "to auto-create one."
+        );
+
+        return;
+
+    }
+
+
+    const adminName =
+        process.env.ADMIN_NAME ||
+        "Sapphire Admin";
+
+
+    const passwordHash =
+        bcrypt.hashSync(
+            adminPassword,
+            12
+        );
+
+
+    db
+        .prepare(`
+            INSERT INTO admins
+            (email, password, name, role)
+            VALUES (?, ?, ?, ?)
+        `)
+        .run(
+            adminEmail,
+            passwordHash,
+            adminName,
+            "admin"
+        );
+
+
+    console.log(
+        "First admin account created for: " +
+        adminEmail
+    );
+
+})();
 
 
 /* =========================
