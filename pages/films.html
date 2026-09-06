@@ -1,0 +1,2471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Films — Sapphire Films Entertainment
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <meta
+        name="description"
+        content="Films by Sapphire Films Entertainment."
+    >
+
+
+    <style>
+
+        /* =========================================
+           RESET
+        ========================================== */
+
+        * {
+
+            margin:
+                0;
+
+            padding:
+                0;
+
+            box-sizing:
+                border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior:
+                smooth;
+
+        }
+
+
+        body {
+
+            background:
+                #050505;
+
+            color:
+                #ffffff;
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            overflow-x:
+                hidden;
+
+        }
+
+
+        a {
+
+            color:
+                inherit;
+
+            text-decoration:
+                none;
+
+        }
+
+
+        img {
+
+            display:
+                block;
+
+            max-width:
+                100%;
+
+        }
+
+
+        /* =========================================
+           HEADER
+        ========================================== */
+
+        .site-header {
+
+            position:
+                fixed;
+
+            top:
+                0;
+
+            left:
+                0;
+
+            width:
+                100%;
+
+            z-index:
+                1000;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            padding:
+                28px
+                40px;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(0,0,0,.75),
+                    rgba(0,0,0,0)
+                );
+
+        }
+
+
+        .logo {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            font-size:
+                18px;
+
+            font-weight:
+                600;
+
+            letter-spacing:
+                3px;
+
+        }
+
+
+        .logo img {
+
+            display:
+                block;
+
+            height:
+                100px;
+
+            width:
+                auto;
+
+        }
+
+
+        .logo span {
+
+            display:
+                block;
+
+            margin-top:
+                6px;
+
+            font-size:
+                8px;
+
+            font-weight:
+                400;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .5;
+
+        }
+
+
+        .main-nav {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            gap:
+                35px;
+
+        }
+
+
+        .main-nav a {
+
+            position:
+                relative;
+
+            font-size:
+                11px;
+
+            letter-spacing:
+                2px;
+
+        }
+
+
+        .main-nav a::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            left:
+                0;
+
+            bottom:
+                -6px;
+
+            width:
+                100%;
+
+            height:
+                1px;
+
+            background:
+                #ffffff;
+
+            transform:
+                scaleX(0);
+
+            transform-origin:
+                right;
+
+            transition:
+                transform
+                .4s
+                ease;
+
+        }
+
+
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+
+            transform:
+                scaleX(1);
+
+            transform-origin:
+                left;
+
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================== */
+
+        .page-hero {
+
+            position:
+                relative;
+
+            min-height:
+                100vh;
+
+            display:
+                flex;
+
+            align-items:
+                flex-end;
+
+            padding:
+                0
+                7vw
+                90px;
+
+            overflow:
+                hidden;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        /*
+            Background media uploaded through:
+
+            ADMIN
+            →
+            MEDIA
+            →
+            FILMS HERO
+
+            is rendered here.
+        */
+
+        .page-hero-media {
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            z-index:
+                0;
+
+            background:
+                #050505;
+
+            overflow:
+                hidden;
+
+            pointer-events:
+                none;
+
+        }
+
+
+        .page-hero-media::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(5,5,5,.96) 0%,
+                    rgba(5,5,5,.58) 45%,
+                    rgba(5,5,5,.35) 100%
+                );
+
+            z-index:
+                2;
+
+        }
+
+
+        .page-hero-media img,
+        .page-hero-media video {
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            object-fit:
+                cover;
+
+            opacity:
+                .55;
+
+        }
+
+
+        .page-hero-content {
+
+            position:
+                relative;
+
+            z-index:
+                3;
+
+            width:
+                100%;
+
+        }
+
+
+        .hero-eyebrow {
+
+            margin-bottom:
+                20px;
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                4px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .page-hero h1 {
+
+            font-size:
+                clamp(
+                    70px,
+                    13vw,
+                    190px
+                );
+
+            line-height:
+                .85;
+
+            font-weight:
+                300;
+
+            letter-spacing:
+                -8px;
+
+        }
+
+
+        .hero-description {
+
+            max-width:
+                520px;
+
+            margin-top:
+                40px;
+
+            font-size:
+                13px;
+
+            line-height:
+                1.7;
+
+            opacity:
+                .5;
+
+        }
+
+
+        /* =========================================
+           FILMS SECTION
+        ========================================== */
+
+        .films-section {
+
+            padding:
+                100px
+                7vw
+                120px;
+
+        }
+
+
+        .section-top {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            padding-bottom:
+                18px;
+
+            margin-bottom:
+                55px;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .12
+                );
+
+        }
+
+
+        .section-label {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .project-count {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .35;
+
+        }
+
+
+        /* =========================================
+           FILM GRID
+        ========================================== */
+
+        .films-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fill,
+                    minmax(
+                        420px,
+                        1fr
+                    )
+                );
+
+            gap:
+                90px
+                45px;
+
+        }
+
+
+        .film-card {
+
+            display:
+                block;
+
+            min-width:
+                0;
+
+        }
+
+
+        .film-image {
+
+            position:
+                relative;
+
+            width:
+                100%;
+
+            aspect-ratio:
+                16 / 10;
+
+            overflow:
+                hidden;
+
+            background:
+                #111111;
+
+        }
+
+
+        .film-image img {
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            object-fit:
+                cover;
+
+            transform:
+                scale(
+                    1.04
+                );
+
+            transition:
+                transform
+                1s
+                cubic-bezier(
+                    .2,
+                    .7,
+                    .2,
+                    1
+                );
+
+        }
+
+
+        .film-card:hover
+        .film-image img {
+
+            transform:
+                scale(
+                    1
+                );
+
+        }
+
+
+        .film-overlay {
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            background:
+                rgba(
+                    0,
+                    0,
+                    0,
+                    .22
+                );
+
+            opacity:
+                0;
+
+            transition:
+                opacity
+                .5s
+                ease;
+
+        }
+
+
+        .film-card:hover
+        .film-overlay {
+
+            opacity:
+                1;
+
+        }
+
+
+        .view-project {
+
+            padding:
+                13px
+                18px;
+
+            border:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .55
+                );
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            background:
+                rgba(
+                    0,
+                    0,
+                    0,
+                    .35
+                );
+
+        }
+
+
+        /* =========================================
+           FILM INFORMATION
+        ========================================== */
+
+        .film-info {
+
+            display:
+                flex;
+
+            align-items:
+                flex-start;
+
+            justify-content:
+                space-between;
+
+            gap:
+                30px;
+
+            padding-top:
+                18px;
+
+            margin-top:
+                14px;
+
+            border-top:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .2
+                );
+
+        }
+
+
+        .film-title {
+
+            font-size:
+                18px;
+
+            font-weight:
+                500;
+
+            letter-spacing:
+                2px;
+
+        }
+
+
+        .film-meta {
+
+            margin-top:
+                8px;
+
+            font-size:
+                9px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .45;
+
+        }
+
+
+        .film-year {
+
+            font-size:
+                9px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .45;
+
+        }
+
+
+        /* =========================================
+           EMPTY / ERROR
+        ========================================== */
+
+        .empty-state,
+        .error-state {
+
+            grid-column:
+                1 / -1;
+
+            min-height:
+                300px;
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            text-align:
+                center;
+
+            gap:
+                15px;
+
+            font-size:
+                9px;
+
+            line-height:
+                2;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .45;
+
+        }
+
+
+        .empty-state strong,
+        .error-state strong {
+
+            font-size:
+                10px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                1;
+
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================== */
+
+        .site-footer {
+
+            padding:
+                110px
+                7vw
+                55px;
+
+            border-top:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        .footer-top {
+
+            display:
+                flex;
+
+            align-items:
+                flex-start;
+
+            justify-content:
+                space-between;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                40px;
+
+            padding-bottom:
+                40px;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        .footer-logo {
+
+            font-size:
+                16px;
+
+            letter-spacing:
+                4px;
+
+        }
+
+
+        .footer-logo img {
+
+            display:
+                block;
+
+            height:
+                150px;
+
+            width:
+                auto;
+
+        }
+
+
+        .footer-logo span {
+
+            display:
+                block;
+
+            margin-top:
+                8px;
+
+            font-size:
+                6px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .footer-nav {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                22px;
+
+        }
+
+
+        .footer-nav a {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .5;
+
+            transition:
+                opacity .3s ease;
+
+        }
+
+
+        .footer-nav a:hover {
+
+            opacity:
+                1;
+
+        }
+
+
+        .footer-social {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                14px;
+
+        }
+
+
+        .footer-social a {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            width:
+                46px;
+
+            height:
+                46px;
+
+            border-radius:
+                12px;
+
+            background:
+                rgba(255,255,255,.07);
+
+            opacity:
+                1;
+
+            transition:
+                background .3s ease, transform .3s ease;
+
+        }
+
+
+        .footer-social a svg {
+
+            width:
+                20px;
+
+            height:
+                20px;
+
+            color:
+                #ffffff;
+
+        }
+
+
+        .footer-social a:hover {
+
+            background:
+                rgba(255,255,255,.16);
+
+            transform:
+                translateY(-2px);
+
+        }
+
+
+        .footer-bottom {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            gap:
+                15px;
+
+            padding-top:
+                22px;
+
+            font-size:
+                7px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .3;
+
+        }
+
+
+        .footer-bottom a {
+
+            opacity:
+                1;
+
+            transition:
+                opacity .3s ease;
+
+        }
+
+
+        .footer-bottom a:hover {
+
+            opacity:
+                .6;
+
+        }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================== */
+
+        @media (
+            max-width: 800px
+        ) {
+
+            .site-header {
+
+                padding:
+                    22px
+                    25px;
+
+            }
+
+
+            .logo img {
+
+                height:
+                    70px;
+
+            }
+
+
+            .main-nav {
+
+                gap:
+                    18px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size:
+                    7px;
+
+            }
+
+
+            .page-hero {
+
+                min-height:
+                    100svh;
+
+                padding:
+                    0
+                    25px
+                    60px;
+
+            }
+
+
+            .page-hero h1 {
+
+                letter-spacing:
+                    -4px;
+
+            }
+
+
+            .films-section {
+
+                padding:
+                    80px
+                    25px
+                    90px;
+
+            }
+
+
+            .films-grid {
+
+                grid-template-columns:
+                    1fr;
+
+                gap:
+                    50px;
+
+            }
+
+
+            .site-footer {
+
+                padding:
+                    60px
+                    25px
+                    30px;
+
+            }
+
+
+            .footer-top {
+
+                flex-direction:
+                    column;
+
+                gap:
+                    25px;
+
+            }
+
+
+            .footer-bottom {
+
+                flex-direction:
+                    column;
+
+                align-items:
+                    flex-start;
+
+                gap:
+                    12px;
+
+            }
+
+        }
+
+
+        @media (
+            max-width: 500px
+        ) {
+
+            .logo {
+
+                font-size:
+                    12px;
+
+            }
+
+
+            .logo img {
+
+                height:
+                    44px;
+
+            }
+
+
+            .main-nav {
+
+                gap:
+                    12px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size:
+                    6px;
+
+                letter-spacing:
+                    1px;
+
+            }
+
+
+            .page-hero h1 {
+
+                font-size:
+                    65px;
+
+            }
+
+
+            .hero-description {
+
+                font-size:
+                    11px;
+
+            }
+
+
+            .film-title {
+
+                font-size:
+                    15px;
+
+            }
+
+        }
+
+
+        /* =========================================
+           PAGE TRANSITION
+        ========================================== */
+
+        body {
+
+            animation:
+                pageFadeIn
+                .6s
+                ease
+                both;
+
+        }
+
+
+        @keyframes pageFadeIn {
+
+            from {
+
+                opacity:
+                    0;
+
+            }
+
+            to {
+
+                opacity:
+                    1;
+
+            }
+
+        }
+
+
+        @media (
+            prefers-reduced-motion: reduce
+        ) {
+
+            *,
+            *::before,
+            *::after {
+
+                animation-duration:
+                    .01ms !important;
+
+                animation-iteration-count:
+                    1 !important;
+
+                transition-duration:
+                    .01ms !important;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="site-header">
+
+
+        <a
+            href="../index.html"
+            class="logo"
+        >
+
+            <img data-site-logo
+                src="../assets/logos/sapphire-logo-header.png"
+                alt="Sapphire Films Entertainment"
+            >
+
+        </a>
+
+
+        <nav class="main-nav">
+
+
+            <a
+                href="../index.html"
+            >
+                HOME
+            </a>
+
+
+            <a
+                href="films.html"
+                class="active"
+            >
+                FILMS
+            </a>
+
+
+            <a
+                href="commercials.html"
+            >
+                COMMERCIALS
+            </a>
+
+
+            <a
+                href="../index.html#team"
+            >
+                TEAM
+            </a>
+
+
+            <a
+                href="news.html"
+            >
+                NEWS
+            </a>
+
+
+            <a
+                href="about.html"
+            >
+                ABOUT
+            </a>
+
+
+            <a
+                href="contact.html"
+            >
+                CONTACT
+            </a>
+
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+
+    <section
+        class="page-hero"
+        id="films-hero"
+    >
+
+
+        <!--
+            This is populated from:
+
+            /api/uploads/site
+
+            using the:
+
+            films_hero
+
+            slot.
+        -->
+
+        <div
+            id="films-hero-media"
+            class="page-hero-media"
+            aria-hidden="true"
+        ></div>
+
+
+        <div
+            class="page-hero-content"
+        >
+
+
+            <p
+                class="hero-eyebrow"
+            >
+                SAPPHIRE / FEATURE FILMS
+            </p>
+
+
+            <h1 id="films-heading">
+                FILMS
+            </h1>
+
+
+            <p
+                class="hero-description"
+            >
+                Stories built with cinematic ambition,
+                emotional depth and uncompromising
+                visual craft.
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         FILMS
+    ========================================== -->
+
+    <main
+        class="films-section"
+    >
+
+
+        <div
+            class="section-top"
+        >
+
+
+            <span
+                class="section-label"
+            >
+                SELECTED WORK
+            </span>
+
+
+            <span
+                id="project-count"
+                class="project-count"
+            >
+                —
+            </span>
+
+
+        </div>
+
+
+        <div
+            id="films-grid"
+            class="films-grid"
+        >
+
+
+            <div
+                class="loading-state"
+            >
+                LOADING FILMS
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer
+        class="site-footer"
+    >
+
+        <div class="footer-top">
+
+            <div
+                class="footer-logo"
+            >
+
+                <img data-site-logo
+                    src="../assets/logos/sapphire-logo-v2.png"
+                    alt="Sapphire Films Entertainment"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <nav class="footer-nav">
+
+                <a href="commercials.html">COMMERCIALS</a>
+
+                <a href="../index.html#team">TEAM</a>
+
+                <a href="news.html">NEWS</a>
+
+                <a href="about.html">ABOUT</a>
+
+                <a href="contact.html">CONTACT</a>
+
+            </nav>
+
+
+            <nav class="footer-social" aria-label="Social media">
+
+                <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+
+                <a data-social="linkedin" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.66 4.77 6.11V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.97V21h-4V9Z"/></svg></a>
+
+                <a data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.6-.46-5.33a2.9 2.9 0 0 0-2.05-2.05C18.76 4.15 12 4.15 12 4.15s-6.76 0-8.49.47A2.9 2.9 0 0 0 1.46 6.67C1 8.4 1 12 1 12s0 3.6.46 5.33a2.9 2.9 0 0 0 2.05 2.05C5.24 19.85 12 19.85 12 19.85s6.76 0 8.49-.47a2.9 2.9 0 0 0 2.05-2.05C23 15.6 23 12 23 12ZM9.75 15.02V8.98L15.5 12l-5.75 3.02Z"/></svg></a>
+
+                <a data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.17 2.09 15.89 2 14.54 2 11.7 2 9.75 3.66 9.75 6.7V9.5H6.5v4h3.25V22h4.25V13.5Z"/></svg></a>
+
+                <a data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21.5l-7.5 8.57L23 22h-6.828l-5.35-6.99L4.7 22H1.44l8.03-9.18L1 2h6.994l4.84 6.4L18.244 2Zm-1.198 18h1.833L7.05 3.94H5.08L17.046 20Z"/></svg></a>
+
+            </nav>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 SAPPHIRE FILMS ENTERTAINMENT
+            </span>
+
+            <span>
+                BENGALURU / INDIA
+            </span>
+
+            <a href="privacy.html">
+                PRIVACY &amp; COOKIES
+            </a>
+
+        </div>
+
+
+    </footer>
+
+
+    <script src="../js/cookie-consent.js"></script>
+
+    <script src="../js/social-links.js"></script>
+
+    <script src="../js/site-logo.js"></script>
+
+
+
+    <!-- =========================================
+         SCRIPT
+    ========================================== -->
+
+    <script>
+
+        /* =========================================
+           API
+        ========================================== */
+
+        const API_URL =
+            window.location.hostname === "localhost" ||
+            window.location.hostname === "127.0.0.1"
+
+                ?
+
+                "http://localhost:3000"
+
+                :
+
+                "";
+
+
+        /* =========================================
+           ELEMENTS
+        ========================================== */
+
+        const filmsGrid =
+            document.getElementById(
+                "films-grid"
+            );
+
+
+        const projectCount =
+            document.getElementById(
+                "project-count"
+            );
+
+
+        const filmsHeroMedia =
+            document.getElementById(
+                "films-hero-media"
+            );
+
+
+        /* =========================================
+           MEDIA URL
+        ========================================== */
+
+        function getMediaURL(
+            url
+        ) {
+
+            if (
+                !url
+            ) {
+
+                return "";
+
+            }
+
+
+            if (
+                url.startsWith(
+                    "http://"
+                )
+
+                ||
+
+                url.startsWith(
+                    "https://"
+                )
+            ) {
+
+                return url;
+
+            }
+
+
+            if (
+                url.startsWith(
+                    "/"
+                )
+            ) {
+
+                return `${API_URL}${url}`;
+
+            }
+
+
+            return url;
+
+        }
+
+
+        /* =========================================
+           ESCAPE HTML
+        ========================================== */
+
+        function escapeHTML(
+            value
+        ) {
+
+            const div =
+                document.createElement(
+                    "div"
+                );
+
+
+            div.textContent =
+                value || "";
+
+
+            return div.innerHTML;
+
+        }
+
+
+        /* =========================================
+           LOAD PAGE HEADING
+        ========================================== */
+
+        async function loadPageHeading() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/content`
+                    );
+
+
+                if (!response.ok) {
+                    return;
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                const field =
+                    data?.content?.films;
+
+
+                if (!field || !field.text) {
+                    return;
+                }
+
+
+                const heading =
+                    document.getElementById(
+                        "films-heading"
+                    );
+
+
+                if (heading) {
+
+                    heading.textContent =
+                        field.text;
+
+
+                    if (field.fontSize) {
+                        heading.style.fontSize = field.fontSize;
+                    }
+
+
+                    if (field.alignment) {
+                        heading.style.textAlign = field.alignment;
+                    }
+
+                }
+
+            }
+
+            catch (error) {
+
+                console.log(
+                    "Could not load page heading."
+                );
+
+            }
+
+        }
+
+
+        /* =========================================
+           LOAD FILMS HERO
+        ========================================== */
+
+        async function loadFilmsHero() {
+
+            if (
+                !filmsHeroMedia
+            ) {
+
+                return;
+
+            }
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/uploads/site`,
+                        {
+
+                            method:
+                                "GET",
+
+                            cache:
+                                "no-store"
+
+                        }
+                    );
+
+
+                if (
+                    !response.ok
+                ) {
+
+                    throw new Error(
+                        `Site media API returned ${response.status}`
+                    );
+
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                if (
+                    !data ||
+                    !data.success ||
+                    !Array.isArray(
+                        data.media
+                    )
+                ) {
+
+                    throw new Error(
+                        "Invalid site media response."
+                    );
+
+                }
+
+
+                const filmsHero =
+                    data.media.find(
+                        media =>
+                            media.slot ===
+                            "films_hero"
+                    );
+
+
+                /*
+                    Nothing assigned.
+
+                    Keep the original black
+                    Films hero.
+                */
+
+                if (
+                    !filmsHero ||
+                    !filmsHero.url
+                ) {
+
+                    return;
+
+                }
+
+
+                const mediaURL =
+                    getMediaURL(
+                        filmsHero.url
+                    );
+
+
+                /*
+                    Add a cache-busting value
+                    based on updated_at.
+
+                    This prevents the browser from
+                    showing an older cached background.
+                */
+
+                const cacheVersion =
+                    filmsHero.updated_at
+                        ?
+
+                        encodeURIComponent(
+                            filmsHero.updated_at
+                        )
+
+                        :
+
+                        Date.now();
+
+
+                const finalURL =
+                    `${mediaURL}${
+                        mediaURL.includes("?")
+                            ? "&"
+                            : "?"
+                    }v=${cacheVersion}`;
+
+
+                filmsHeroMedia.innerHTML =
+                    "";
+
+
+                if (
+                    filmsHero.media_type ===
+                    "video"
+                ) {
+
+                    const video =
+                        document.createElement(
+                            "video"
+                        );
+
+
+                    video.src =
+                        finalURL;
+
+
+                    video.autoplay =
+                        true;
+
+
+                    video.muted =
+                        true;
+
+
+                    video.loop =
+                        true;
+
+
+                    video.playsInline =
+                        true;
+
+
+                    video.preload =
+                        "metadata";
+
+
+                    filmsHeroMedia.appendChild(
+                        video
+                    );
+
+
+                    /*
+                        Some browsers require an
+                        explicit play attempt.
+                    */
+
+                    video.play()
+                        .catch(
+                            () => {
+
+                                /*
+                                    Autoplay may be blocked.
+                                    The muted video will still
+                                    be available to the browser.
+                                */
+
+                            }
+                        );
+
+                }
+
+                else {
+
+                    const image =
+                        document.createElement(
+                            "img"
+                        );
+
+
+                    image.src =
+                        finalURL;
+
+
+                    image.alt =
+                        "";
+
+
+                    image.loading =
+                        "eager";
+
+
+                    filmsHeroMedia.appendChild(
+                        image
+                    );
+
+                }
+
+            }
+
+            catch (
+                error
+            ) {
+
+                console.error(
+                    "Films hero loading error:",
+                    error
+                );
+
+                /*
+                    Do not break the Films page
+                    if the hero media is unavailable.
+                */
+
+            }
+
+        }
+
+
+        /* =========================================
+           LOAD FILMS
+        ========================================== */
+
+        async function loadFilms() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/projects`,
+                        {
+
+                            method:
+                                "GET",
+
+                            cache:
+                                "no-store"
+
+                        }
+                    );
+
+
+                if (
+                    !response.ok
+                ) {
+
+                    throw new Error(
+                        `Projects API returned ${response.status}`
+                    );
+
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                if (
+                    !data ||
+                    !data.success ||
+                    !Array.isArray(
+                        data.projects
+                    )
+                ) {
+
+                    throw new Error(
+                        "Invalid projects API response."
+                    );
+
+                }
+
+
+                const films =
+                    data.projects
+                        .filter(
+                            project => {
+
+                                return (
+                                    String(
+                                        project.category ||
+                                        ""
+                                    )
+                                    .trim()
+                                    .toLowerCase()
+                                    ===
+                                    "film"
+                                );
+
+                            }
+                        );
+
+
+                renderFilms(
+                    films
+                );
+
+            }
+
+            catch (
+                error
+            ) {
+
+                console.error(
+                    "Films loading error:",
+                    error
+                );
+
+
+                if (
+                    filmsGrid
+                ) {
+
+                    filmsGrid.innerHTML = `
+
+                        <div
+                            class="error-state"
+                        >
+
+                            <strong>
+                                UNABLE TO LOAD FILMS
+                            </strong>
+
+                            <span>
+                                PLEASE TRY AGAIN LATER.
+                            </span>
+
+                        </div>
+
+                    `;
+
+                }
+
+            }
+
+        }
+
+
+        /* =========================================
+           RENDER FILMS
+        ========================================== */
+
+        function renderFilms(
+            films
+        ) {
+
+            if (
+                projectCount
+            ) {
+
+                projectCount.textContent =
+                    films.length
+                        .toString()
+                        .padStart(
+                            2,
+                            "0"
+                        );
+
+            }
+
+
+            if (
+                !filmsGrid
+            ) {
+
+                return;
+
+            }
+
+
+            if (
+                films.length === 0
+            ) {
+
+                filmsGrid.innerHTML = `
+
+                    <div
+                        class="empty-state"
+                    >
+
+                        <strong>
+                            NO FILMS PUBLISHED
+                        </strong>
+
+                        <span>
+                            Published film projects
+                            will appear here.
+                        </span>
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+            filmsGrid.innerHTML =
+                films
+                    .map(
+                        project =>
+                            createFilmCard(
+                                project
+                            )
+                    )
+                    .join(
+                        ""
+                    );
+
+        }
+
+
+        /* =========================================
+           CREATE FILM CARD
+        ========================================== */
+
+        function createFilmCard(
+            project
+        ) {
+
+            const title =
+                escapeHTML(
+                    project.title ||
+                    "Untitled Film"
+                );
+
+
+            const category =
+                escapeHTML(
+                    project.category ||
+                    "Film"
+                );
+
+
+            const year =
+                project.year
+
+                    ?
+
+                    escapeHTML(
+                        String(
+                            project.year
+                        )
+                    )
+
+                    :
+
+                    "";
+
+
+            const slug =
+                encodeURIComponent(
+                    project.slug ||
+                    project.id
+                );
+
+
+            /*
+                IMPORTANT:
+
+                Films listing uses ONLY the
+                project thumbnail.
+
+                Hero image belongs to the
+                individual project detail page.
+
+                This prevents an old thumbnail
+                from being silently mixed with
+                a hero image.
+            */
+
+            const imageURL =
+                getMediaURL(
+                    project.thumbnail_url
+                );
+
+
+            const image =
+                imageURL
+
+                    ?
+
+                    `
+
+                        <img
+                            src="${escapeHTML(
+                                imageURL
+                            )}"
+                            alt="${title}"
+                            loading="lazy"
+                        >
+
+                    `
+
+                    :
+
+                    `
+
+                        <div
+                            style="
+                                width:100%;
+                                height:100%;
+                                display:flex;
+                                align-items:center;
+                                justify-content:center;
+                                font-size:8px;
+                                letter-spacing:3px;
+                                opacity:.3;
+                            "
+                        >
+
+                            SAPPHIRE
+
+                        </div>
+
+                    `;
+
+
+            return `
+
+                <a
+                    href="project.html?slug=${slug}"
+                    class="film-card"
+                >
+
+                    <div
+                        class="film-image"
+                    >
+
+                        ${image}
+
+
+                        <div
+                            class="film-overlay"
+                        >
+
+                            <span
+                                class="view-project"
+                            >
+                                VIEW
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="film-info"
+                    >
+
+                        <div>
+
+                            <div
+                                class="film-title"
+                            >
+                                ${title}
+                            </div>
+
+
+                            <div
+                                class="film-meta"
+                            >
+                                ${category}
+                            </div>
+
+                        </div>
+
+
+                        ${
+                            year
+
+                                ?
+
+                                `
+
+                                    <div
+                                        class="film-year"
+                                    >
+                                        ${year}
+                                    </div>
+
+                                `
+
+                                :
+
+                                ""
+
+                        }
+
+                    </div>
+
+                </a>
+
+            `;
+
+        }
+
+
+        /* =========================================
+           INITIALIZE
+        ========================================== */
+
+        /*
+            Load both systems independently.
+
+            1. Films Hero
+               ← Media / Site Control
+
+            2. Film Cards
+               ← Projects / Thumbnail
+        */
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            () => {
+
+                loadPageHeading();
+
+                loadFilmsHero();
+
+                loadFilms();
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>

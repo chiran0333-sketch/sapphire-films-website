@@ -1,0 +1,501 @@
+/*
+    SAPPHIRE FILMS ENTERTAINMENT
+    SITE CONTENT ADMIN
+*/
+
+
+.content-intro {
+
+    max-width:
+        620px;
+
+    margin-bottom:
+        40px;
+
+    font-size:
+        11px;
+
+    line-height:
+        1.8;
+
+    opacity:
+        .5;
+
+}
+
+
+.content-status {
+
+    min-height:
+        20px;
+
+    margin-bottom:
+        25px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        0;
+
+}
+
+
+.content-status.success {
+
+    opacity:
+        1;
+
+    color:
+        #ffffff;
+
+}
+
+
+.content-status.error {
+
+    opacity:
+        1;
+
+    color:
+        #ff7777;
+
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.content-sections {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                380px,
+                1fr
+            )
+        );
+
+    gap:
+        30px;
+
+}
+
+
+.content-card {
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    background:
+        #101010;
+
+    padding:
+        30px;
+
+}
+
+
+.content-card-label {
+
+    margin-bottom:
+        6px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .4;
+
+}
+
+
+.content-card-title {
+
+    margin-bottom:
+        22px;
+
+    font-size:
+        16px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        .3px;
+
+}
+
+
+.content-card textarea {
+
+    width:
+        100%;
+
+    min-height:
+        80px;
+
+    padding:
+        14px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .12
+        );
+
+    outline:
+        none;
+
+    background:
+        #080808;
+
+    color:
+        #ffffff;
+
+    font-family:
+        inherit;
+
+    font-size:
+        13px;
+
+    line-height:
+        1.6;
+
+    resize:
+        vertical;
+
+}
+
+
+.content-card textarea:focus {
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            .4
+        );
+
+}
+
+
+.content-card small {
+
+    display:
+        block;
+
+    margin-top:
+        10px;
+
+    font-size:
+        8px;
+
+    line-height:
+        1.6;
+
+    opacity:
+        .3;
+
+}
+
+
+.content-card-controls {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:
+        16px;
+
+    margin-top:
+        20px;
+
+}
+
+
+.content-card-controls label {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        8px;
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .45;
+
+}
+
+
+.content-card-controls select {
+
+    padding:
+        11px 10px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .12
+        );
+
+    outline:
+        none;
+
+    background:
+        #080808;
+
+    color:
+        #ffffff;
+
+    font-family:
+        inherit;
+
+    font-size:
+        10px;
+
+    cursor:
+        pointer;
+
+}
+
+
+.content-card-controls select:focus {
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            .4
+        );
+
+}
+
+
+.content-card-controls select option {
+
+    background:
+        #111111;
+
+    color:
+        #ffffff;
+
+}
+
+
+.content-card-footer {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        16px;
+
+    margin-top:
+        20px;
+
+}
+
+
+.content-save-button {
+
+    padding:
+        12px 22px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+
+    background:
+        #ffffff;
+
+    color:
+        #000000;
+
+    font-family:
+        inherit;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        2px;
+
+    cursor:
+        pointer;
+
+    transition:
+        opacity .3s ease;
+
+}
+
+
+.content-save-button:hover {
+
+    opacity:
+        .8;
+
+}
+
+
+.content-save-button:disabled {
+
+    opacity:
+        .4;
+
+    cursor:
+        not-allowed;
+
+}
+
+
+.content-card-message {
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        1px;
+
+    opacity:
+        0;
+
+    transition:
+        opacity .3s ease;
+
+}
+
+
+.content-card-message.visible {
+
+    opacity:
+        .6;
+
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
+
+.content-social-block {
+
+    margin-top:
+        60px;
+
+    padding-top:
+        50px;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+}
+
+
+.content-social-block h2 {
+
+    margin-bottom:
+        14px;
+
+    font-size:
+        22px;
+
+    font-weight:
+        400;
+
+}
+
+
+.social-links-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                260px,
+                1fr
+            )
+        );
+
+    gap:
+        24px;
+
+    margin-bottom:
+        30px;
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (
+    max-width: 700px
+) {
+
+    .content-sections {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}

@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SAPPHIRE — NEWS</title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+    <link
+        rel="stylesheet"
+        href="css/admin.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/news.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="admin-sidebar">
+
+
+        <div class="admin-logo">
+
+            SAPPHIRE
+
+            <span>
+                FILMS ENTERTAINMENT
+            </span>
+
+        </div>
+
+
+        <nav class="admin-nav">
+
+
+            <a
+                href="dashboard.html"
+                class="nav-item"
+            >
+
+                <span class="nav-number">01</span>
+
+                <span>DASHBOARD</span>
+
+            </a>
+
+
+            <a
+                href="projects.html"
+                class="nav-item"
+            >
+
+                <span class="nav-number">02</span>
+
+                <span>PROJECTS</span>
+
+            </a>
+
+
+            <a
+                href="news.html"
+                class="nav-item active"
+            >
+
+                <span class="nav-number">03</span>
+
+                <span>NEWS</span>
+
+            </a>
+
+
+            <a
+                href="media.html"
+                class="nav-item"
+            >
+
+                <span class="nav-number">04</span>
+
+                <span>MEDIA</span>
+
+            </a>
+
+
+            <a
+                href="maverick.html"
+                class="nav-item"
+            >
+
+                <span class="nav-number">05</span>
+
+                <span>MAVERICK UNIT</span>
+
+            </a>
+
+
+            <a
+                href="content.html"
+                class="nav-item"
+            >
+
+                <span class="nav-number">06</span>
+
+                <span>CONTENT</span>
+
+            </a>
+
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+
+            <div class="sidebar-admin-block">
+
+                <span class="sidebar-label">
+                    LOGGED IN AS
+                </span>
+
+                <span
+                    id="sidebar-admin-name"
+                    class="sidebar-admin"
+                >
+                    ADMIN
+                </span>
+
+            </div>
+
+
+            <button
+                id="logout-button"
+                class="logout-button"
+                type="button"
+            >
+
+                LOG OUT
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+
+        </div>
+
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main class="admin-main">
+
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="admin-header">
+
+
+            <div>
+
+                <p class="admin-eyebrow">
+                    SAPPHIRE / CONTENT
+                </p>
+
+                <h1>
+                    NEWS
+                </h1>
+
+            </div>
+
+
+            <button
+                id="add-news-button"
+                class="primary-button"
+                type="button"
+            >
+                + ADD NEWS
+            </button>
+
+
+        </header>
+
+
+        <!-- =====================================
+             NEWS FORM
+        ====================================== -->
+
+        <section
+            id="news-form-section"
+            class="news-form-section hidden"
+        >
+
+
+            <div class="form-header">
+
+
+                <div>
+
+                    <p class="admin-eyebrow">
+                        NEWS MANAGEMENT
+                    </p>
+
+                    <h2 id="form-title">
+                        ADD NEWS
+                    </h2>
+
+                </div>
+
+
+                <button
+                    id="cancel-button"
+                    class="secondary-button"
+                    type="button"
+                >
+                    CANCEL
+                </button>
+
+
+            </div>
+
+
+            <form
+                id="news-form"
+                enctype="multipart/form-data"
+            >
+
+
+                <!-- =================================
+                     HIDDEN ID
+                ================================== -->
+
+                <input
+                    type="hidden"
+                    id="news-id"
+                >
+
+
+                <!-- =================================
+                     BASIC INFORMATION
+                ================================== -->
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        BASIC INFORMATION
+                    </div>
+
+
+                    <div class="form-grid">
+
+
+                        <div class="form-field">
+
+
+                            <label for="title">
+                                NEWS TITLE
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="title"
+                                placeholder="Sapphire Films Entertainment announces new project"
+                                autocomplete="off"
+                                required
+                            >
+
+
+                        </div>
+
+
+                        <div class="form-field">
+
+
+                            <label for="slug">
+                                SLUG
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="slug"
+                                placeholder="sapphire-productions-new-project"
+                                autocomplete="off"
+                                required
+                            >
+
+
+                            <small>
+                                Use lowercase letters,
+                                numbers and hyphens.
+                            </small>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =================================
+                     DESCRIPTION
+                ================================== -->
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        DESCRIPTION
+                    </div>
+
+
+                    <div class="form-field">
+
+
+                        <textarea
+                            id="description"
+                            rows="8"
+                            placeholder="Write the news article or announcement..."
+                        ></textarea>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =================================
+                     NEWS IMAGE
+                ================================== -->
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        NEWS IMAGE
+                    </div>
+
+
+                    <div class="upload-field">
+
+
+                        <label
+                            for="image-file"
+                            class="upload-box"
+                            id="image-upload-box"
+                        >
+
+
+                            <div class="upload-icon">
+                                +
+                            </div>
+
+
+                            <strong>
+                                CHOOSE NEWS IMAGE
+                            </strong>
+
+
+                            <span>
+                                JPG / PNG / WEBP / GIF
+                            </span>
+
+
+                        </label>
+
+
+                        <input
+                            type="file"
+                            id="image-file"
+                            accept="image/jpeg,image/png,image/webp,image/gif"
+                            hidden
+                        >
+
+
+                        <div
+                            id="image-preview"
+                            class="media-preview hidden"
+                        ></div>
+
+
+                        <div
+                            id="image-status"
+                            class="upload-status"
+                        ></div>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =================================
+                     NEWS VIDEO
+                ================================== -->
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        NEWS VIDEO (OPTIONAL)
+                    </div>
+
+
+                    <div class="form-field">
+
+
+                        <label for="video-url">
+                            VIDEO URL OR YOUTUBE LINK
+                        </label>
+
+
+                        <input
+                            type="text"
+                            id="video-url"
+                            placeholder="https://www.youtube.com/watch?v=..."
+                            autocomplete="off"
+                        >
+
+
+                        <small>
+                            Paste a YouTube link here, or
+                            upload a video file below and
+                            it will fill in automatically.
+                        </small>
+
+
+                    </div>
+
+
+                    <div class="upload-field">
+
+
+                        <label
+                            for="video-file"
+                            class="upload-box"
+                            id="video-upload-box"
+                        >
+
+
+                            <div class="upload-icon">
+                                +
+                            </div>
+
+
+                            <strong>
+                                CHOOSE VIDEO FILE
+                            </strong>
+
+
+                            <span>
+                                MP4 / WEBM / MOV
+                            </span>
+
+
+                        </label>
+
+
+                        <input
+                            type="file"
+                            id="video-file"
+                            accept="video/mp4,video/webm,video/quicktime"
+                            hidden
+                        >
+
+
+                        <div
+                            id="video-preview"
+                            class="media-preview hidden"
+                        ></div>
+
+
+                        <div
+                            id="video-status"
+                            class="upload-status"
+                        ></div>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =================================
+                     SETTINGS
+                ================================== -->
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        SETTINGS
+                    </div>
+
+
+                    <div class="settings-row">
+
+
+                        <label class="checkbox-label">
+
+
+                            <input
+                                type="checkbox"
+                                id="published"
+                                checked
+                            >
+
+
+                            <span>
+                                PUBLISHED
+                            </span>
+
+
+                        </label>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =================================
+                     IMAGE URL
+                ================================== -->
+
+                <input
+                    type="hidden"
+                    id="image-url"
+                >
+
+
+                <!-- =================================
+                     MESSAGE
+                ================================== -->
+
+                <div
+                    id="form-message"
+                    class="form-message"
+                ></div>
+
+
+                <!-- =================================
+                     SUBMIT
+                ================================== -->
+
+                <button
+                    type="submit"
+                    class="publish-button"
+                    id="publish-news-button"
+                >
+                    PUBLISH NEWS
+                </button>
+
+
+            </form>
+
+
+        </section>
+
+
+        <!-- =====================================
+             NEWS LIST
+        ====================================== -->
+
+        <section class="news-section">
+
+
+            <div class="section-heading">
+
+
+                <span>
+                    ALL NEWS
+                </span>
+
+
+                <span>
+                    SAPPHIRE
+                </span>
+
+
+            </div>
+
+
+            <div
+                id="news-list"
+                class="news-list"
+            >
+
+                <div class="loading-state">
+                    LOADING NEWS...
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+</div>
+
+
+<script src="js/news.js"></script>
+
+
+</body>
+
+</html>

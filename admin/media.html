@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        SAPPHIRE — MEDIA
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <link
+        rel="stylesheet"
+        href="css/admin.css"
+    >
+
+
+    <link
+        rel="stylesheet"
+        href="css/media.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+        <!-- =========================================
+             SIDEBAR
+        ========================================== -->
+
+        <aside class="admin-sidebar">
+
+
+            <div class="admin-logo">
+
+                SAPPHIRE
+
+                <span>
+                    FILMS ENTERTAINMENT
+                </span>
+
+            </div>
+
+
+            <nav class="admin-nav">
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">01</span>
+
+                    <span>DASHBOARD</span>
+
+                </a>
+
+
+                <a
+                    href="projects.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">02</span>
+
+                    <span>PROJECTS</span>
+
+                </a>
+
+
+                <a
+                    href="news.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">03</span>
+
+                    <span>NEWS</span>
+
+                </a>
+
+
+                <a
+                    href="media.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-number">04</span>
+
+                    <span>MEDIA</span>
+
+                </a>
+
+
+                <a
+                    href="maverick.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">05</span>
+
+                    <span>MAVERICK UNIT</span>
+
+                </a>
+
+
+                <a
+                    href="content.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">06</span>
+
+                    <span>CONTENT</span>
+
+                </a>
+
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+
+                <div class="sidebar-admin-block">
+
+                    <span class="sidebar-label">
+                        LOGGED IN AS
+                    </span>
+
+                    <span
+                        id="sidebar-admin-name"
+                        class="sidebar-admin"
+                    >
+
+                        ADMIN
+
+                    </span>
+
+                </div>
+
+
+                <button
+                    id="logout-button"
+                    class="logout-button"
+                    type="button"
+                >
+
+                    LOG OUT
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================================
+             MAIN
+        ========================================== -->
+
+        <main class="admin-main">
+
+
+            <header class="admin-header">
+
+
+                <div>
+
+                    <p class="admin-eyebrow">
+
+                        SAPPHIRE / CONTENT
+
+                    </p>
+
+
+                    <h1>
+                        MEDIA
+                    </h1>
+
+                </div>
+
+
+                <button
+                    id="add-media-button"
+                    class="primary-button"
+                    type="button"
+                >
+
+                    + ADD MEDIA
+
+                </button>
+
+
+            </header>
+
+
+
+            <section
+                id="media-form-section"
+                class="media-form-section hidden"
+            >
+
+
+                <div class="form-header">
+
+
+                    <div>
+
+                        <p class="admin-eyebrow">
+
+                            MEDIA MANAGEMENT
+
+                        </p>
+
+
+                        <h2>
+
+                            ADD MEDIA
+
+                        </h2>
+
+                    </div>
+
+
+                    <button
+                        id="cancel-media-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+
+                        CANCEL
+
+                    </button>
+
+
+                </div>
+
+
+
+                <div class="media-type-switcher">
+
+
+                    <button
+                        type="button"
+                        class="media-type-button active"
+                        data-media-type="upload"
+                    >
+
+                        UPLOAD FILE
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="media-type-button"
+                        data-media-type="external"
+                    >
+
+                        EXTERNAL LINK
+
+                    </button>
+
+
+                </div>
+
+
+
+                <div
+                    id="upload-media-panel"
+                    class="media-panel active"
+                >
+
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+                            UPLOAD MEDIA
+                        </div>
+
+
+                        <div class="upload-field">
+
+
+                            <label
+                                for="media-file"
+                                class="media-upload-box"
+                                id="media-upload-box"
+                            >
+
+
+                                <div class="upload-icon">
+                                    +
+                                </div>
+
+
+                                <strong>
+                                    CHOOSE MEDIA
+                                </strong>
+
+
+                                <span>
+                                    JPG / PNG / WEBP / GIF /
+                                    MP4 / WEBM / MOV
+                                </span>
+
+
+                            </label>
+
+
+                            <input
+                                type="file"
+                                id="media-file"
+                                accept="
+                                    image/jpeg,
+                                    image/png,
+                                    image/webp,
+                                    image/gif,
+                                    video/mp4,
+                                    video/webm,
+                                    video/quicktime
+                                "
+                                hidden
+                            >
+
+
+                            <div
+                                id="media-preview"
+                                class="media-preview hidden"
+                            ></div>
+
+
+                            <div
+                                id="media-upload-status"
+                                class="upload-status"
+                            ></div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div
+                    id="external-media-panel"
+                    class="media-panel"
+                >
+
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+                            EXTERNAL MEDIA
+                        </div>
+
+
+                        <div class="form-field">
+
+
+                            <label for="external-url">
+                                MEDIA URL
+                            </label>
+
+
+                            <input
+                                type="url"
+                                id="external-url"
+                                placeholder="https://..."
+                                autocomplete="off"
+                            >
+
+
+                            <small>
+                                Paste a YouTube, Vimeo,
+                                image, video, or other
+                                externally hosted media URL.
+                            </small>
+
+
+                        </div>
+
+
+                        <div
+                            id="external-preview"
+                            class="media-preview hidden"
+                        ></div>
+
+
+                        <div
+                            id="external-status"
+                            class="upload-status"
+                        ></div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="form-block">
+
+
+                    <div class="form-block-title">
+                        MEDIA INFORMATION
+                    </div>
+
+
+                    <div class="form-grid">
+
+
+                        <div class="form-field">
+
+
+                            <label for="media-title">
+                                TITLE
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="media-title"
+                                placeholder="Promise — Trailer"
+                                autocomplete="off"
+                            >
+
+
+                        </div>
+
+
+                        <div class="form-field">
+
+
+                            <label for="media-category">
+                                CATEGORY
+                            </label>
+
+
+                            <select id="media-category">
+
+
+                                <option value="">
+                                    Select category
+                                </option>
+
+
+                                <option value="Film">
+                                    Film
+                                </option>
+
+
+                                <option value="Commercial">
+                                    Commercial
+                                </option>
+
+
+                                <option value="News">
+                                    News
+                                </option>
+
+
+                                <option value="Behind The Scenes">
+                                    Behind The Scenes
+                                </option>
+
+
+                                <option value="General">
+                                    General
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div
+                    id="media-form-message"
+                    class="form-message"
+                ></div>
+
+
+
+                <button
+                    type="button"
+                    id="save-media-button"
+                    class="publish-button"
+                >
+
+                    ADD TO MEDIA LIBRARY
+
+                </button>
+
+
+            </section>
+
+
+
+            <section class="media-library-section">
+
+
+                <div class="section-heading">
+
+
+                    <span>
+                        MEDIA LIBRARY
+                    </span>
+
+
+                    <span>
+                        SAPPHIRE
+                    </span>
+
+
+                </div>
+
+
+
+                <div class="media-toolbar">
+
+
+                    <div class="media-filter-group">
+
+
+                        <button
+                            type="button"
+                            class="media-filter active"
+                            data-filter="all"
+                        >
+                            ALL
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="media-filter"
+                            data-filter="image"
+                        >
+                            IMAGES
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="media-filter"
+                            data-filter="video"
+                        >
+                            VIDEOS
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="media-filter"
+                            data-filter="external"
+                        >
+                            EXTERNAL
+                        </button>
+
+
+                    </div>
+
+
+                    <div
+                        id="media-count"
+                        class="media-count"
+                    >
+                        0 ITEMS
+                    </div>
+
+
+                </div>
+
+
+
+                <div
+                    id="media-grid"
+                    class="media-grid"
+                >
+
+
+                    <div class="loading-state">
+                        LOADING MEDIA...
+                    </div>
+
+
+                </div>
+
+
+
+                <div
+                    id="media-empty"
+                    class="media-empty hidden"
+                >
+
+
+                    <div class="media-empty-title">
+                        MEDIA LIBRARY IS EMPTY
+                    </div>
+
+
+                    <div class="media-empty-description">
+                        Upload your first image or video,
+                        or add an external media link.
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="empty-add-media-button"
+                        class="secondary-button"
+                    >
+
+                        + ADD MEDIA
+
+                    </button>
+
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+
+    <script
+        src="js/media.js"
+    ></script>
+
+    <script
+        src="js/site-media.js"
+    ></script>
+
+
+</body>
+
+</html>

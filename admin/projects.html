@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        SAPPHIRE — PROJECTS
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <!-- =========================================
+         ADMIN BASE CSS
+    ========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/admin.css"
+    >
+
+
+    <!-- =========================================
+         PROJECTS CSS
+    ========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/projects.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         ADMIN LAYOUT
+    ========================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =========================================
+             SIDEBAR
+        ========================================== -->
+
+        <aside class="admin-sidebar">
+
+
+            <!-- LOGO -->
+
+            <div class="admin-logo">
+
+                SAPPHIRE
+
+                <span>
+                    FILMS ENTERTAINMENT
+                </span>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="admin-nav">
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">01</span>
+
+                    <span>DASHBOARD</span>
+
+                </a>
+
+
+                <a
+                    href="projects.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-number">02</span>
+
+                    <span>PROJECTS</span>
+
+                </a>
+
+
+                <a
+                    href="news.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">03</span>
+
+                    <span>NEWS</span>
+
+                </a>
+
+
+                <a
+                    href="media.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">04</span>
+
+                    <span>MEDIA</span>
+
+                </a>
+
+
+                <a
+                    href="maverick.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">05</span>
+
+                    <span>MAVERICK UNIT</span>
+
+                </a>
+
+
+                <a
+                    href="content.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">06</span>
+
+                    <span>CONTENT</span>
+
+                </a>
+
+
+            </nav>
+
+
+            <!-- LOGOUT -->
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-admin-block">
+
+                    <span class="sidebar-label">LOGGED IN AS</span>
+
+                    <span
+                        id="sidebar-admin-name"
+                        class="sidebar-admin"
+                    >ADMIN</span>
+
+                </div>
+
+
+                <button
+                    id="logout-button"
+                    class="logout-button"
+                    type="button"
+                >
+
+                    LOG OUT
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================================
+             MAIN CONTENT
+        ========================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =====================================
+                 PAGE HEADER
+            ====================================== -->
+
+            <header class="admin-header">
+
+
+                <div>
+
+                    <p class="admin-eyebrow">
+
+                        SAPPHIRE / CONTENT
+
+                    </p>
+
+
+                    <h1>
+
+                        PROJECTS
+
+                    </h1>
+
+                </div>
+
+
+                <button
+                    id="add-project-button"
+                    class="primary-button"
+                    type="button"
+                >
+
+                    + ADD PROJECT
+
+                </button>
+
+
+            </header>
+
+
+
+            <!-- =====================================
+                 PROJECT FORM
+            ====================================== -->
+
+            <section
+                id="project-form-section"
+                class="project-form-section hidden"
+            >
+
+
+                <!-- FORM HEADER -->
+
+                <div class="form-header">
+
+
+                    <div>
+
+                        <p class="admin-eyebrow">
+
+                            PROJECT MANAGEMENT
+
+                        </p>
+
+
+                        <h2 id="form-title">
+
+                            ADD PROJECT
+
+                        </h2>
+
+                    </div>
+
+
+                    <button
+                        id="cancel-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+
+                        CANCEL
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- =================================
+                     PROJECT FORM
+                ================================== -->
+
+                <form
+                    id="project-form"
+                    enctype="multipart/form-data"
+                >
+
+
+                    <!-- =================================
+                         PROJECT ID
+                    ================================== -->
+
+                    <input
+                        type="hidden"
+                        id="project-id"
+                    >
+
+
+
+                    <!-- =================================
+                         BASIC INFORMATION
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            BASIC INFORMATION
+
+                        </div>
+
+
+                        <div class="form-grid">
+
+
+                            <!-- TITLE -->
+
+                            <div class="form-field">
+
+
+                                <label for="title">
+
+                                    PROJECT TITLE
+
+                                </label>
+
+
+                                <input
+                                    type="text"
+                                    id="title"
+                                    placeholder="Promise"
+                                    autocomplete="off"
+                                    required
+                                >
+
+
+                            </div>
+
+
+
+                            <!-- SLUG -->
+
+                            <div class="form-field">
+
+
+                                <label for="slug">
+
+                                    SLUG
+
+                                </label>
+
+
+                                <input
+                                    type="text"
+                                    id="slug"
+                                    placeholder="promise"
+                                    autocomplete="off"
+                                    required
+                                >
+
+
+                                <small>
+
+                                    Use lowercase letters,
+                                    numbers and hyphens.
+
+                                </small>
+
+
+                            </div>
+
+
+
+                            <!-- CATEGORY -->
+
+                            <div class="form-field">
+
+
+                                <label for="category">
+
+                                    CATEGORY
+
+                                </label>
+
+
+                                <select
+                                    id="category"
+                                    required
+                                >
+
+
+                                    <option value="">
+
+                                        Select category
+
+                                    </option>
+
+
+                                    <option value="Film">
+
+                                        Film
+
+                                    </option>
+
+
+                                    <option value="Commercial">
+
+                                        Commercial
+
+                                    </option>
+
+
+                                </select>
+
+
+                            </div>
+
+
+
+                            <!-- YEAR -->
+
+                            <div class="form-field">
+
+
+                                <label for="year">
+
+                                    YEAR
+
+                                </label>
+
+
+                                <input
+                                    type="number"
+                                    id="year"
+                                    placeholder="2026"
+                                    min="1900"
+                                    max="2100"
+                                >
+
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         DESCRIPTION
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            DESCRIPTION
+
+                        </div>
+
+
+                        <div class="form-field">
+
+
+                            <textarea
+                                id="description"
+                                rows="7"
+                                placeholder="Write a description about the project..."
+                            ></textarea>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         THUMBNAIL IMAGE
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            THUMBNAIL IMAGE
+
+                        </div>
+
+
+                        <div class="upload-field">
+
+
+                            <label
+                                for="thumbnail-file"
+                                class="upload-box"
+                                id="thumbnail-upload-box"
+                            >
+
+
+                                <div class="upload-icon">
+
+                                    +
+
+                                </div>
+
+
+                                <strong>
+
+                                    CHOOSE THUMBNAIL
+
+                                </strong>
+
+
+                                <span>
+
+                                    JPG / PNG / WEBP / GIF
+
+                                </span>
+
+
+                            </label>
+
+
+                            <input
+                                type="file"
+                                id="thumbnail-file"
+                                accept="image/jpeg,image/png,image/webp,image/gif"
+                                hidden
+                            >
+
+
+                            <div
+                                id="thumbnail-preview"
+                                class="media-preview hidden"
+                            ></div>
+
+
+                            <div
+                                id="thumbnail-status"
+                                class="upload-status"
+                            ></div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         HERO IMAGE
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            HERO IMAGE
+
+                        </div>
+
+
+                        <div class="upload-field">
+
+
+                            <label
+                                for="hero-image-file"
+                                class="upload-box"
+                                id="hero-upload-box"
+                            >
+
+
+                                <div class="upload-icon">
+
+                                    +
+
+                                </div>
+
+
+                                <strong>
+
+                                    CHOOSE HERO IMAGE OR VIDEO
+
+                                </strong>
+
+
+                                <span>
+
+                                    JPG / PNG / WEBP / GIF / MP4 / WEBM / MOV
+
+                                </span>
+
+
+                            </label>
+
+
+                            <input
+                                type="file"
+                                id="hero-image-file"
+                                accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime"
+                                hidden
+                            >
+
+
+                            <div
+                                id="hero-preview"
+                                class="media-preview hidden"
+                            ></div>
+
+
+                            <div
+                                id="hero-status"
+                                class="upload-status"
+                            ></div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         TRAILER
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            TRAILER
+
+                        </div>
+
+
+                        <div class="form-field">
+
+
+                            <label for="trailer-url">
+                                VIDEO URL OR YOUTUBE LINK
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="trailer-url"
+                                placeholder="https://www.youtube.com/watch?v=..."
+                                autocomplete="off"
+                            >
+
+
+                            <small>
+                                Paste a YouTube link here, or
+                                upload a video file below and
+                                it will fill in automatically.
+                            </small>
+
+
+                        </div>
+
+
+                        <div class="upload-field">
+
+
+                            <label
+                                for="trailer-file"
+                                class="upload-box"
+                                id="trailer-upload-box"
+                            >
+
+
+                                <div class="upload-icon">
+
+                                    +
+
+                                </div>
+
+
+                                <strong>
+
+                                    CHOOSE TRAILER
+
+                                </strong>
+
+
+                                <span>
+
+                                    MP4 / WEBM / MOV
+
+                                </span>
+
+
+                            </label>
+
+
+                            <input
+                                type="file"
+                                id="trailer-file"
+                                accept="video/mp4,video/webm,video/quicktime"
+                                hidden
+                            >
+
+
+                            <div
+                                id="trailer-preview"
+                                class="media-preview hidden"
+                            ></div>
+
+
+                            <div
+                                id="trailer-status"
+                                class="upload-status"
+                            ></div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         SETTINGS
+                    ================================== -->
+
+                    <div class="form-block">
+
+
+                        <div class="form-block-title">
+
+                            SETTINGS
+
+                        </div>
+
+
+                        <div class="settings-row">
+
+
+                            <!-- FEATURED -->
+
+                            <label class="checkbox-label">
+
+
+                                <input
+                                    type="checkbox"
+                                    id="featured"
+                                >
+
+
+                                <span>
+
+                                    FEATURED PROJECT
+
+                                </span>
+
+
+                            </label>
+
+
+
+                            <!-- STATUS -->
+
+                            <div class="form-field status-field">
+
+
+                                <label for="status">
+
+                                    STATUS
+
+                                </label>
+
+
+                                <select id="status">
+
+
+                                    <option value="published">
+
+                                        Published
+
+                                    </option>
+
+
+                                    <option value="draft">
+
+                                        Draft
+
+                                    </option>
+
+
+                                </select>
+
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         MEDIA URLS
+                    ================================== -->
+
+                    <input
+                        type="hidden"
+                        id="thumbnail-url"
+                    >
+
+
+                    <input
+                        type="hidden"
+                        id="hero-image-url"
+                    >
+
+
+
+                    <!-- =================================
+                         FORM MESSAGE
+                    ================================== -->
+
+                    <div
+                        id="form-message"
+                        class="form-message"
+                    ></div>
+
+
+
+                    <!-- =================================
+                         SUBMIT
+                    ================================== -->
+
+                    <button
+                        type="submit"
+                        class="publish-button"
+                        id="publish-project-button"
+                    >
+
+                        PUBLISH PROJECT
+
+                    </button>
+
+
+                </form>
+
+
+            </section>
+
+
+
+            <!-- =====================================
+                 PROJECT LIST
+            ====================================== -->
+
+            <section class="projects-section">
+
+
+                <!-- SECTION HEADING -->
+
+                <div class="section-heading">
+
+
+                    <span>
+
+                        ALL PROJECTS
+
+                    </span>
+
+
+                    <span>
+
+                        SAPPHIRE
+
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- PROJECT GRID -->
+
+                <div
+                    id="projects-list"
+                    class="projects-list"
+                >
+
+
+                    <div class="loading-state">
+
+                        LOADING PROJECTS...
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         PROJECT JAVASCRIPT
+    ========================================== -->
+
+    <script src="js/projects.js"></script>
+
+
+</body>
+
+</html>

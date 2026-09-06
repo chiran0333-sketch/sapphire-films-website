@@ -1,0 +1,921 @@
+        /* =========================================
+           BASE
+        ========================================== */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        html {
+            scroll-behavior: auto;
+        }
+
+
+        body {
+            background: #050505;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+
+        /* =========================================
+           HEADER
+        ========================================== */
+
+        .site-header {
+
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            z-index: 1000;
+
+            width: 100%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            padding: 28px 40px;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(0,0,0,.65),
+                    transparent
+                );
+
+        }
+
+
+        .logo {
+
+            font-size: 18px;
+
+            font-weight: 600;
+
+            letter-spacing: 3px;
+
+        }
+
+
+        .logo span {
+
+            display: block;
+
+            margin-top: 6px;
+
+            font-size: 8px;
+
+            font-weight: 400;
+
+            letter-spacing: 3px;
+
+            opacity: .5;
+
+        }
+
+
+        .main-nav {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 35px;
+
+        }
+
+
+        .main-nav a {
+
+            position: relative;
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+        }
+
+
+        .main-nav a::after {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -6px;
+
+            width: 100%;
+            height: 1px;
+
+            background: #fff;
+
+            transform: scaleX(0);
+
+            transform-origin: right;
+
+            transition:
+                transform .4s ease;
+
+        }
+
+
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+
+            transform: scaleX(1);
+
+            transform-origin: left;
+
+        }
+
+
+
+        /* =========================================
+           HERO
+        ========================================== */
+
+        .page-hero {
+
+            position: relative;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            align-items: flex-end;
+
+            padding:
+                0 7vw 100px;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,.08);
+
+            overflow: hidden;
+
+            isolation: isolate;
+
+        }
+
+
+
+        /* =========================================
+           COMMERCIALS HERO MEDIA
+        ========================================== */
+
+        .page-hero-media {
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 0;
+
+            width: 100%;
+            height: 100%;
+
+            overflow: hidden;
+
+            background: #050505;
+
+            pointer-events: none;
+
+        }
+
+
+        .page-hero-media img,
+        .page-hero-media video {
+
+            position: absolute;
+
+            inset: 0;
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            object-position: center center;
+
+            display: block;
+
+        }
+
+
+
+        /* =========================================
+           HERO MEDIA OVERLAY
+        ========================================== */
+
+        .page-hero-media::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 1;
+
+            background:
+
+                linear-gradient(
+                    to bottom,
+                    rgba(0,0,0,.45) 0%,
+                    rgba(0,0,0,.20) 45%,
+                    rgba(0,0,0,.65) 100%
+                );
+
+            pointer-events: none;
+
+        }
+
+
+
+        /* =========================================
+           HERO CONTENT
+        ========================================== */
+
+        .page-hero > .hero-content {
+
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 1250px;
+
+        }
+
+
+        .hero-eyebrow {
+
+            margin-bottom: 25px;
+
+            font-size: 8px;
+
+            letter-spacing: 4px;
+
+            opacity: .4;
+
+        }
+
+
+        .page-hero h1 {
+
+            font-size: clamp(
+                46px,
+                7.8vw,
+                112px
+            );
+
+            line-height: .85;
+
+            font-weight: 300;
+
+            letter-spacing: -5px;
+
+        }
+
+
+        .hero-description {
+
+            max-width: 520px;
+
+            margin-top: 40px;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            letter-spacing: .5px;
+
+            opacity: .45;
+
+        }
+
+
+
+        /* =========================================
+           COMMERCIAL SECTION
+        ========================================== */
+
+        .commercials-section {
+
+            padding:
+                0 7vw 140px;
+
+        }
+
+
+
+        .section-top {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            padding: 25px 0;
+
+            margin-bottom: 70px;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,.08);
+
+        }
+
+
+        .section-label,
+        .project-count {
+
+            font-size: 7px;
+
+            letter-spacing: 3px;
+
+            opacity: .4;
+
+        }
+
+
+
+        /* =========================================
+           COMMERCIAL GRID
+        ========================================== */
+
+        .commercials-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap:
+                70px 35px;
+
+        }
+
+
+
+        /* =========================================
+           COMMERCIAL CARD
+        ========================================== */
+
+        .commercial-project {
+
+            display: block;
+
+            cursor: pointer;
+
+        }
+
+
+        .commercial-project-image {
+
+            position: relative;
+
+            width: 100%;
+
+            aspect-ratio: 16 / 10;
+
+            overflow: hidden;
+
+            background: #090909;
+
+        }
+
+
+        .commercial-project-image img {
+
+            display: block;
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            transform: scale(1.02);
+
+            transition:
+                transform 1s cubic-bezier(.16,1,.3,1);
+
+        }
+
+
+        .commercial-project:hover
+        .commercial-project-image img {
+
+            transform: scale(1.06);
+
+        }
+
+
+
+        /* =========================================
+           OVERLAY
+        ========================================== */
+
+        .commercial-overlay {
+
+            position: absolute;
+
+            inset: 0;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                rgba(0,0,0,.18);
+
+            opacity: 0;
+
+            transition:
+                opacity .4s ease;
+
+        }
+
+
+        .commercial-project:hover
+        .commercial-overlay {
+
+            opacity: 1;
+
+        }
+
+
+        .view-project {
+
+            padding:
+                12px 20px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.45);
+
+            background:
+                rgba(0,0,0,.35);
+
+            backdrop-filter:
+                blur(8px);
+
+            font-size: 7px;
+
+            letter-spacing: 3px;
+
+        }
+
+
+
+        /* =========================================
+           PROJECT INFO
+        ========================================== */
+
+        .commercial-project-info {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding-top: 18px;
+
+        }
+
+
+        .commercial-project-title {
+
+            font-size: 15px;
+
+            font-weight: 400;
+
+            letter-spacing: 1px;
+
+        }
+
+
+        .commercial-project-meta {
+
+            margin-top: 8px;
+
+            font-size: 7px;
+
+            letter-spacing: 2px;
+
+            opacity: .4;
+
+        }
+
+
+        .commercial-project-year {
+
+            flex-shrink: 0;
+
+            font-size: 8px;
+
+            letter-spacing: 2px;
+
+            opacity: .35;
+
+        }
+
+
+
+        /* =========================================
+           EMPTY STATE
+        ========================================== */
+
+        .empty-state {
+
+            grid-column: 1 / -1;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(255,255,255,.08);
+
+        }
+
+
+        .empty-state strong {
+
+            display: block;
+
+            margin-bottom: 15px;
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+
+            font-weight: 400;
+
+        }
+
+
+        .empty-state span {
+
+            font-size: 8px;
+
+            letter-spacing: 1px;
+
+            opacity: .35;
+
+        }
+
+
+
+        /* =========================================
+           LOADING
+        ========================================== */
+
+        .loading-state {
+
+            grid-column: 1 / -1;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            font-size: 8px;
+
+            letter-spacing: 4px;
+
+            opacity: .35;
+
+        }
+
+
+
+        /* =========================================
+           ERROR
+        ========================================== */
+
+        .error-state {
+
+            grid-column: 1 / -1;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            font-size: 8px;
+
+            line-height: 2;
+
+            letter-spacing: 2px;
+
+            opacity: .45;
+
+        }
+
+
+
+        /* =========================================
+           FOOTER
+        ========================================== */
+
+        .site-footer {
+
+            padding:
+                80px 7vw 45px;
+
+            border-top:
+                1px solid
+                rgba(255,255,255,.08);
+
+        }
+
+
+        .footer-top {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            justify-content: space-between;
+
+            flex-wrap: wrap;
+
+            gap: 40px;
+
+            padding-bottom: 40px;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,.08);
+
+        }
+
+
+        .footer-logo {
+
+            font-size: 12px;
+
+            letter-spacing: 4px;
+
+        }
+
+
+        .footer-logo span {
+
+            display: block;
+
+            margin-top: 8px;
+
+            font-size: 6px;
+
+            letter-spacing: 3px;
+
+            opacity: .4;
+
+        }
+
+
+        .footer-nav {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+
+        }
+
+
+        .footer-nav a {
+
+            font-size: 8px;
+
+            letter-spacing: 2px;
+
+            opacity: .5;
+
+            transition: opacity .3s ease;
+
+        }
+
+
+        .footer-nav a:hover {
+
+            opacity: 1;
+
+        }
+
+
+        .footer-bottom {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            padding-top: 22px;
+
+            font-size: 7px;
+
+            letter-spacing: 2px;
+
+            opacity: .3;
+
+        }
+
+
+        .footer-bottom a {
+
+            opacity: 1;
+
+            transition: opacity .3s ease;
+
+        }
+
+
+        .footer-bottom a:hover {
+
+            opacity: .6;
+
+        }
+
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================== */
+
+        @media (
+            max-width: 1100px
+        ) {
+
+            .commercials-grid {
+
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            }
+
+        }
+
+
+        @media (
+            max-width: 800px
+        ) {
+
+            .site-header {
+
+                padding:
+                    22px 25px;
+
+            }
+
+
+            .main-nav {
+
+                gap: 18px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size: 7px;
+
+            }
+
+
+            .page-hero {
+
+                min-height: 100svh;
+
+                padding:
+                    0 25px 60px;
+
+            }
+
+
+            .page-hero h1 {
+
+                letter-spacing: -4px;
+
+            }
+
+
+            .commercials-section {
+
+                padding:
+                    0 25px 90px;
+
+            }
+
+
+            .commercials-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 60px;
+
+            }
+
+
+            .site-footer {
+
+                padding:
+                    60px 25px 30px;
+
+            }
+
+
+            .footer-top {
+
+                flex-direction: column;
+
+                gap: 25px;
+
+            }
+
+
+            .footer-bottom {
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                gap: 12px;
+
+            }
+
+        }
+
+
+
+        @media (
+            max-width: 500px
+        ) {
+
+            .logo {
+
+                font-size: 12px;
+
+            }
+
+
+            .main-nav {
+
+                gap: 12px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size: 6px;
+
+                letter-spacing: 1px;
+
+            }
+
+
+            .page-hero h1 {
+
+                font-size: 65px;
+
+            }
+
+
+            .hero-description {
+
+                font-size: 11px;
+
+            }
+
+        }
+

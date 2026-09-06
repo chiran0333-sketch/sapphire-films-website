@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SAPPHIRE — CONTENT</title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <link
+        rel="stylesheet"
+        href="css/admin.css"
+    >
+
+
+    <link
+        rel="stylesheet"
+        href="css/content.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+        <!-- =========================================
+             SIDEBAR
+        ========================================== -->
+
+        <aside class="admin-sidebar">
+
+
+            <div class="admin-logo">
+
+                SAPPHIRE
+
+                <span>
+                    FILMS ENTERTAINMENT
+                </span>
+
+            </div>
+
+
+            <nav class="admin-nav">
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">01</span>
+
+                    <span>DASHBOARD</span>
+
+                </a>
+
+
+                <a
+                    href="projects.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">02</span>
+
+                    <span>PROJECTS</span>
+
+                </a>
+
+
+                <a
+                    href="news.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">03</span>
+
+                    <span>NEWS</span>
+
+                </a>
+
+
+                <a
+                    href="media.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">04</span>
+
+                    <span>MEDIA</span>
+
+                </a>
+
+
+                <a
+                    href="maverick.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-number">05</span>
+
+                    <span>MAVERICK UNIT</span>
+
+                </a>
+
+
+                <a
+                    href="content.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-number">06</span>
+
+                    <span>CONTENT</span>
+
+                </a>
+
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-admin-block">
+
+                    <span class="sidebar-label">
+                        LOGGED IN AS
+                    </span>
+
+                    <span
+                        id="sidebar-admin-name"
+                        class="sidebar-admin"
+                    >
+                        ADMIN
+                    </span>
+
+                </div>
+
+
+                <button
+                    id="logout-button"
+                    class="logout-button"
+                    type="button"
+                >
+
+                    LOG OUT
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================================
+             MAIN
+        ========================================== -->
+
+        <main class="admin-main">
+
+
+            <header class="admin-header">
+
+
+                <div>
+
+                    <p class="admin-eyebrow">
+                        SAPPHIRE / SITE CONTROL
+                    </p>
+
+                    <h1>
+                        CONTENT
+                    </h1>
+
+                </div>
+
+
+            </header>
+
+
+            <p class="content-intro">
+                Edit the text, font size and alignment for the
+                headings and labels shown across the site. Leave
+                a field blank to fall back to the site's default.
+            </p>
+
+
+            <div
+                id="content-status"
+                class="content-status"
+            ></div>
+
+
+
+            <!-- =====================================
+                 CONTENT SECTIONS
+            ====================================== -->
+
+            <div
+                id="content-sections"
+                class="content-sections"
+            >
+
+                <div class="loading-state">
+                    LOADING CONTENT...
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 SOCIAL MEDIA LINKS
+            ====================================== -->
+
+            <div class="content-social-block">
+
+                <h2>
+                    SOCIAL MEDIA LINKS
+                </h2>
+
+                <p class="content-intro">
+                    Add links to your social profiles. Leave a
+                    field blank to hide that icon from the site
+                    footer. WhatsApp is intentionally not included.
+                </p>
+
+
+                <div
+                    id="social-status"
+                    class="content-status"
+                ></div>
+
+
+                <div class="social-links-grid">
+
+
+                    <div class="form-field">
+
+                        <label for="social-instagram">
+                            INSTAGRAM
+                        </label>
+
+                        <input
+                            type="text"
+                            id="social-instagram"
+                            placeholder="https://instagram.com/yourprofile"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="social-linkedin">
+                            LINKEDIN
+                        </label>
+
+                        <input
+                            type="text"
+                            id="social-linkedin"
+                            placeholder="https://linkedin.com/company/yourpage"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="social-youtube">
+                            YOUTUBE
+                        </label>
+
+                        <input
+                            type="text"
+                            id="social-youtube"
+                            placeholder="https://youtube.com/@yourchannel"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="social-facebook">
+                            FACEBOOK
+                        </label>
+
+                        <input
+                            type="text"
+                            id="social-facebook"
+                            placeholder="https://facebook.com/yourpage"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="social-x">
+                            X
+                        </label>
+
+                        <input
+                            type="text"
+                            id="social-x"
+                            placeholder="https://x.com/yourhandle"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="save-social-links"
+                    class="primary-button"
+                >
+                    SAVE SOCIAL LINKS
+                </button>
+
+            </div>
+
+
+        </main>
+
+
+    </div>
+
+
+    <script src="js/content.js"></script>
+
+
+</body>
+
+</html>

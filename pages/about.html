@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        SAPPHIRE — ABOUT
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <!-- =========================================
+         GLOBAL CSS
+    ========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+
+    <!-- =========================================
+         RESPONSIVE CSS
+    ========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+
+    <!-- =========================================
+         HERO MEDIA
+    ========================================== -->
+
+    <style>
+
+        /* =========================================
+           ABOUT HERO MEDIA
+        ========================================== */
+
+        .about-page-hero {
+
+            position: relative;
+
+            overflow: hidden;
+
+            isolation: isolate;
+
+        }
+
+
+        .about-page-hero-media {
+
+            position: absolute;
+
+            inset: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            z-index: -3;
+
+            overflow: hidden;
+
+            background: #050505;
+
+        }
+
+
+        .about-page-hero-media img,
+        .about-page-hero-media video {
+
+            width: 100%;
+
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            object-position: center;
+
+        }
+
+
+        .about-page-hero-media-overlay {
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 2;
+
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(0,0,0,.32) 0%,
+                    rgba(0,0,0,.20) 42%,
+                    rgba(0,0,0,.76) 100%
+                );
+
+        }
+
+
+        .about-page-hero > *:not(
+            .about-page-hero-media
+        ) {
+
+            position: relative;
+
+            z-index: 5;
+
+        }
+
+
+        .about-page-hero-title {
+
+            position: relative;
+
+            z-index: 5;
+
+        }
+
+
+        .about-page-hero-meta {
+
+            position: relative;
+
+            z-index: 5;
+
+        }
+
+
+        @media (
+            max-width: 700px
+        ) {
+
+            .about-page-hero-media img,
+            .about-page-hero-media video {
+
+                object-position:
+                    center center;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="site-header">
+
+
+        <a
+            href="../index.html"
+            class="logo"
+        >
+
+            <img data-site-logo
+                src="../assets/logos/sapphire-logo-header.png"
+                alt="Sapphire Films Entertainment"
+            >
+
+        </a>
+
+
+        <nav class="main-nav">
+
+
+            <a
+                href="../index.html"
+            >
+                HOME
+            </a>
+
+
+            <a
+                href="films.html"
+            >
+                FILMS
+            </a>
+
+
+            <a
+                href="commercials.html"
+            >
+                COMMERCIALS
+            </a>
+
+
+            <a
+                href="../index.html#team"
+            >
+                TEAM
+            </a>
+
+
+            <a
+                href="news.html"
+            >
+                NEWS
+            </a>
+
+
+            <a
+                href="about.html"
+                class="active"
+            >
+                ABOUT
+            </a>
+
+
+            <a
+                href="contact.html"
+            >
+                CONTACT
+            </a>
+
+
+        </nav>
+
+
+        <button
+            class="menu-button"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            MENU
+        </button>
+
+
+    </header>
+
+
+
+    <!-- =========================================
+         ABOUT HERO
+    ========================================== -->
+
+    <section
+        class="about-page-hero"
+        id="about-hero"
+    >
+
+
+        <!-- =====================================
+             DYNAMIC MEDIA
+        ====================================== -->
+
+        <div
+            id="about-page-hero-media"
+            class="about-page-hero-media"
+            aria-hidden="true"
+        ></div>
+
+
+
+        <!-- =====================================
+             HERO TITLE
+        ====================================== -->
+
+        <div
+            class="about-page-hero-title"
+        >
+
+            <h1 id="about-heading">
+                ABOUT
+            </h1>
+
+        </div>
+
+
+
+        <!-- =====================================
+             HERO META
+        ====================================== -->
+
+        <div
+            class="about-page-hero-meta"
+        >
+
+            <span>
+                SAPPHIRE / PRODUCTION HOUSE
+            </span>
+
+
+            <span>
+                BENGALURU / INDIA
+            </span>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         INTRO
+    ========================================== -->
+
+    <section
+        class="about-page-intro"
+    >
+
+
+        <div
+            class="about-page-intro-content"
+        >
+
+
+            <p
+                class="about-page-lead"
+            >
+
+                Sapphire is an independent
+                production house built around
+                stories, images and ideas that
+                deserve to be felt.
+
+            </p>
+
+
+            <p>
+
+                We develop and produce feature films,
+                commercial films and visual campaigns
+                with a strong emphasis on storytelling,
+                cinematic craft and visual identity.
+
+            </p>
+
+
+            <p>
+
+                From the first idea to the final frame,
+                Sapphire brings writing, direction,
+                production, cinematography and post
+                together under one creative vision.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         CTA
+    ========================================== -->
+
+    <section
+        class="about-page-cta"
+    >
+
+
+        <h2>
+
+            LET'S MAKE
+            <br>
+            SOMETHING
+            <br>
+            WORTH SEEING.
+
+        </h2>
+
+
+        <a
+            href="contact.html"
+        >
+
+            CONTACT US →
+
+        </a>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-logo">
+
+                <img data-site-logo
+                    src="../assets/logos/sapphire-logo-v2.png"
+                    alt="Sapphire Films Entertainment"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <nav class="footer-nav">
+
+                <a href="films.html">FILMS</a>
+
+                <a href="commercials.html">COMMERCIALS</a>
+
+                <a href="../index.html#team">TEAM</a>
+
+                <a href="news.html">NEWS</a>
+
+                <a href="about.html">ABOUT</a>
+
+                <a href="contact.html">CONTACT</a>
+
+            </nav>
+
+
+            <nav class="footer-social" aria-label="Social media">
+
+                <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+
+                <a data-social="linkedin" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.66 4.77 6.11V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.97V21h-4V9Z"/></svg></a>
+
+                <a data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.6-.46-5.33a2.9 2.9 0 0 0-2.05-2.05C18.76 4.15 12 4.15 12 4.15s-6.76 0-8.49.47A2.9 2.9 0 0 0 1.46 6.67C1 8.4 1 12 1 12s0 3.6.46 5.33a2.9 2.9 0 0 0 2.05 2.05C5.24 19.85 12 19.85 12 19.85s6.76 0 8.49-.47a2.9 2.9 0 0 0 2.05-2.05C23 15.6 23 12 23 12ZM9.75 15.02V8.98L15.5 12l-5.75 3.02Z"/></svg></a>
+
+                <a data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.17 2.09 15.89 2 14.54 2 11.7 2 9.75 3.66 9.75 6.7V9.5H6.5v4h3.25V22h4.25V13.5Z"/></svg></a>
+
+                <a data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21.5l-7.5 8.57L23 22h-6.828l-5.35-6.99L4.7 22H1.44l8.03-9.18L1 2h6.994l4.84 6.4L18.244 2Zm-1.198 18h1.833L7.05 3.94H5.08L17.046 20Z"/></svg></a>
+
+            </nav>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 SAPPHIRE FILMS ENTERTAINMENT
+            </span>
+
+            <span>
+                BENGALURU / INDIA
+            </span>
+
+            <a href="privacy.html">
+                PRIVACY &amp; COOKIES
+            </a>
+
+        </div>
+
+
+    </footer>
+
+
+    <script src="../js/cookie-consent.js"></script>
+
+    <script src="../js/social-links.js"></script>
+
+    <script src="../js/site-logo.js"></script>
+
+
+
+    <!-- =========================================
+         SITE MEDIA
+    ========================================== -->
+
+    <script>
+
+        /* =========================================
+           API
+        ========================================== */
+
+        const ABOUT_SITE_MEDIA_API =
+            window.location.hostname === "localhost" ||
+            window.location.hostname === "127.0.0.1"
+
+                ?
+
+                "http://localhost:3000"
+
+                :
+
+                window.location.origin;
+
+
+
+        /* =========================================
+           URL
+        ========================================== */
+
+        function getAboutMediaURL(
+            url
+        ) {
+
+            if (
+                !url
+            ) {
+
+                return "";
+
+            }
+
+
+            if (
+                url.startsWith("http://") ||
+                url.startsWith("https://")
+            ) {
+
+                return url;
+
+            }
+
+
+            if (
+                url.startsWith("/")
+            ) {
+
+                return `${ABOUT_SITE_MEDIA_API}${url}`;
+
+            }
+
+
+            return url;
+
+        }
+
+
+
+        /* =========================================
+           LOAD ABOUT HERO
+        ========================================== */
+
+        async function loadAboutHero() {
+
+            const container =
+                document.getElementById(
+                    "about-page-hero-media"
+                );
+
+
+            if (
+                !container
+            ) {
+
+                return;
+
+            }
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${ABOUT_SITE_MEDIA_API}/api/uploads/site`,
+                        {
+                            method:
+                                "GET",
+
+                            cache:
+                                "no-store"
+                        }
+                    );
+
+
+                if (
+                    !response.ok
+                ) {
+
+                    throw new Error(
+                        `Site media API returned ${response.status}`
+                    );
+
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                if (
+                    !data ||
+                    !data.success ||
+                    !Array.isArray(
+                        data.media
+                    )
+                ) {
+
+                    throw new Error(
+                        "Invalid site media response."
+                    );
+
+                }
+
+
+                const media =
+                    data.media.find(
+                        item =>
+                            item.slot ===
+                            "about_hero"
+                    );
+
+
+                if (
+                    !media ||
+                    !media.url
+                ) {
+
+                    container.innerHTML = "";
+
+                    return;
+
+                }
+
+
+                const mediaURL =
+                    getAboutMediaURL(
+                        media.url
+                    );
+
+
+                const mediaType =
+                    String(
+                        media.media_type ||
+                        ""
+                    ).toLowerCase();
+
+
+                if (
+                    mediaType === "video"
+                ) {
+
+                    const video =
+                        document.createElement(
+                            "video"
+                        );
+
+
+                    video.src =
+                        mediaURL;
+
+
+                    video.autoplay =
+                        true;
+
+
+                    video.muted =
+                        true;
+
+
+                    video.loop =
+                        true;
+
+
+                    video.playsInline =
+                        true;
+
+
+                    video.preload =
+                        "auto";
+
+
+                    video.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+
+                    container.innerHTML = "";
+
+                    container.appendChild(
+                        video
+                    );
+
+
+                    const overlay =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    overlay.className =
+                        "about-page-hero-media-overlay";
+
+
+                    container.appendChild(
+                        overlay
+                    );
+
+
+                    video.play().catch(
+                        () => {}
+                    );
+
+
+                    return;
+
+                }
+
+
+                const image =
+                    document.createElement(
+                        "img"
+                    );
+
+
+                image.src =
+                    mediaURL;
+
+
+                image.alt =
+                    "";
+
+
+                image.decoding =
+                    "async";
+
+
+                image.fetchPriority =
+                    "high";
+
+
+                container.innerHTML = "";
+
+                container.appendChild(
+                    image
+                );
+
+
+                const overlay =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                overlay.className =
+                    "about-page-hero-media-overlay";
+
+
+                container.appendChild(
+                    overlay
+                );
+
+            }
+
+            catch (
+                error
+            ) {
+
+                console.error(
+                    "Could not load About hero media:",
+                    error
+                );
+
+
+                container.innerHTML = "";
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           START
+        ========================================== */
+
+        loadAboutHero();
+
+    </script>
+
+
+
+    <!-- =========================================
+         MAIN WEBSITE JS
+    ========================================== -->
+
+    <script
+        src="../js/main.js"
+    ></script>
+
+
+</body>
+
+</html>

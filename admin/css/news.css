@@ -1,0 +1,1776 @@
+
+/*
+    SAPPHIRE FILMS ENTERTAINMENT
+    ADMIN NEWS MANAGEMENT
+*/
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    box-sizing:
+        border-box;
+
+}
+
+
+html {
+
+    margin:
+        0;
+
+    padding:
+        0;
+
+}
+
+
+body {
+
+    margin:
+        0;
+
+    padding:
+        0;
+
+    background:
+        #0a0a0a;
+
+    color:
+        #fff;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+/* =========================================
+   LAYOUT
+========================================= */
+
+.admin-layout {
+
+    display:
+        flex;
+
+    min-height:
+        100vh;
+
+    background:
+        #0a0a0a;
+
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.admin-sidebar {
+
+    position:
+        fixed;
+
+    top:
+        0;
+
+    left:
+        0;
+
+    width:
+        240px;
+
+    height:
+        100vh;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    padding:
+        40px 30px;
+
+    border-right:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    background:
+        #080808;
+
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.admin-logo {
+
+    font-size:
+        18px;
+
+    font-weight:
+        600;
+
+    letter-spacing:
+        6px;
+
+    line-height:
+        1.3;
+
+}
+
+
+.admin-logo span {
+
+    display:
+        block;
+
+    margin-top:
+        7px;
+
+    font-size:
+        7px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        4px;
+
+    opacity:
+        .45;
+
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.admin-nav {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        5px;
+
+    margin-top:
+        70px;
+
+}
+
+
+.admin-nav a {
+
+    display:
+        block;
+
+    padding:
+        13px 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .45
+        );
+
+    text-decoration:
+        none;
+
+    font-size:
+        9px;
+
+    letter-spacing:
+        3px;
+
+    transition:
+        color .25s ease;
+
+}
+
+
+.admin-nav a:hover {
+
+    color:
+        #fff;
+
+}
+
+
+.admin-nav a.active {
+
+    color:
+        #fff;
+
+}
+
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.logout-button {
+
+    margin-top:
+        auto;
+
+    padding:
+        13px 0;
+
+    border:
+        0;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    background:
+        transparent;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .4
+        );
+
+    text-align:
+        left;
+
+    font-family:
+        inherit;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    cursor:
+        pointer;
+
+    transition:
+        color .25s ease;
+
+}
+
+
+.logout-button:hover {
+
+    color:
+        #fff;
+
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.admin-main {
+
+    width:
+        calc(
+            100% - 240px
+        );
+
+    margin-left:
+        240px;
+
+    padding:
+        55px 65px 100px;
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.admin-header {
+
+    display:
+        flex;
+
+    align-items:
+        flex-end;
+
+    justify-content:
+        space-between;
+
+    gap:
+        30px;
+
+    padding-bottom:
+        45px;
+
+    border-bottom:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+}
+
+
+.admin-eyebrow {
+
+    margin:
+        0 0 13px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .4;
+
+}
+
+
+.admin-header h1 {
+
+    margin:
+        0;
+
+    font-size:
+        42px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        7px;
+
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.primary-button,
+.secondary-button {
+
+    font-family:
+        inherit;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    cursor:
+        pointer;
+
+    transition:
+        opacity .25s ease,
+        background .25s ease,
+        color .25s ease;
+
+}
+
+
+.primary-button {
+
+    padding:
+        15px 22px;
+
+    border:
+        1px solid
+        #fff;
+
+    background:
+        #fff;
+
+    color:
+        #000;
+
+}
+
+
+.primary-button:hover {
+
+    opacity:
+        .8;
+
+}
+
+
+.secondary-button {
+
+    padding:
+        13px 20px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .2
+        );
+
+    background:
+        transparent;
+
+    color:
+        #fff;
+
+}
+
+
+.secondary-button:hover {
+
+    background:
+        #fff;
+
+    color:
+        #000;
+
+}
+
+
+/* =========================================
+   FORM SECTION
+========================================= */
+
+.news-form-section {
+
+    margin-top:
+        50px;
+
+    padding:
+        45px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    background:
+        #0d0d0d;
+
+}
+
+
+.news-form-section.hidden {
+
+    display:
+        none;
+
+}
+
+
+/* =========================================
+   FORM HEADER
+========================================= */
+
+.form-header {
+
+    display:
+        flex;
+
+    align-items:
+        flex-end;
+
+    justify-content:
+        space-between;
+
+    gap:
+        30px;
+
+    margin-bottom:
+        45px;
+
+}
+
+
+.form-header h2 {
+
+    margin:
+        0;
+
+    font-size:
+        22px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        4px;
+
+}
+
+
+/* =========================================
+   FORM BLOCK
+========================================= */
+
+.form-block {
+
+    padding:
+        35px 0;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .07
+        );
+
+}
+
+
+.form-block:first-of-type {
+
+    border-top:
+        0;
+
+    padding-top:
+        0;
+
+}
+
+
+.form-block-title {
+
+    margin-bottom:
+        28px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .45;
+
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.form-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        28px;
+
+}
+
+
+/* =========================================
+   FORM FIELD
+========================================= */
+
+.form-field {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+}
+
+
+.form-field label {
+
+    margin-bottom:
+        11px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .55;
+
+}
+
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+
+    width:
+        100%;
+
+    padding:
+        15px 14px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .13
+        );
+
+    outline:
+        none;
+
+    background:
+        #080808;
+
+    color:
+        #fff;
+
+    font-family:
+        inherit;
+
+    font-size:
+        12px;
+
+    transition:
+        border-color .25s ease;
+
+}
+
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            .45
+        );
+
+}
+
+
+.form-field textarea {
+
+    resize:
+        vertical;
+
+    min-height:
+        170px;
+
+    line-height:
+        1.7;
+
+}
+
+
+.form-field select {
+
+    appearance:
+        none;
+
+    cursor:
+        pointer;
+
+}
+
+
+.form-field select option {
+
+    background:
+        #111;
+
+    color:
+        #fff;
+
+}
+
+
+.form-field small {
+
+    margin-top:
+        9px;
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        1px;
+
+    line-height:
+        1.6;
+
+    opacity:
+        .35;
+
+}
+
+
+/* =========================================
+   UPLOAD FIELD
+========================================= */
+
+.upload-field {
+
+    width:
+        100%;
+
+}
+
+
+/* =========================================
+   UPLOAD BOX
+========================================= */
+
+.upload-box {
+
+    min-height:
+        170px;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        12px;
+
+    padding:
+        30px;
+
+    border:
+        1px dashed
+        rgba(
+            255,
+            255,
+            255,
+            .18
+        );
+
+    background:
+        #080808;
+
+    cursor:
+        pointer;
+
+    text-align:
+        center;
+
+    transition:
+        border-color .25s ease,
+        background .25s ease;
+
+}
+
+
+.upload-box:hover {
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            .5
+        );
+
+    background:
+        #0d0d0d;
+
+}
+
+
+.upload-icon {
+
+    width:
+        34px;
+
+    height:
+        34px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+
+    font-size:
+        18px;
+
+    font-weight:
+        200;
+
+    opacity:
+        .7;
+
+}
+
+
+.upload-box strong {
+
+    font-size:
+        8px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        3px;
+
+}
+
+
+.upload-box span {
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .35;
+
+}
+
+
+/* =========================================
+   MEDIA PREVIEW
+========================================= */
+
+.media-preview {
+
+    width:
+        100%;
+
+    margin-top:
+        20px;
+
+    overflow:
+        hidden;
+
+    background:
+        #050505;
+
+}
+
+
+.media-preview.hidden {
+
+    display:
+        none;
+
+}
+
+
+.media-preview img {
+
+    display:
+        block;
+
+    width:
+        100%;
+
+    max-height:
+        500px;
+
+    object-fit:
+        contain;
+
+    background:
+        #050505;
+
+}
+
+
+/* =========================================
+   UPLOAD STATUS
+========================================= */
+
+.upload-status {
+
+    min-height:
+        18px;
+
+    margin-top:
+        12px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .45;
+
+}
+
+
+.upload-status.success {
+
+    opacity:
+        1;
+
+}
+
+
+.upload-status.error {
+
+    opacity:
+        1;
+
+}
+
+
+/* =========================================
+   SETTINGS
+========================================= */
+
+.settings-row {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        30px;
+
+}
+
+
+.checkbox-label {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    font-size:
+        9px;
+
+    letter-spacing:
+        2px;
+
+    cursor:
+        pointer;
+
+}
+
+
+.checkbox-label input {
+
+    width:
+        16px;
+
+    height:
+        16px;
+
+    accent-color:
+        #fff;
+
+}
+
+
+/* =========================================
+   FORM MESSAGE
+========================================= */
+
+.form-message {
+
+    min-height:
+        20px;
+
+    margin:
+        25px 0;
+
+    font-size:
+        9px;
+
+    letter-spacing:
+        2px;
+
+}
+
+
+.form-message.success {
+
+    opacity:
+        1;
+
+}
+
+
+.form-message.error {
+
+    opacity:
+        1;
+
+}
+
+
+/* =========================================
+   PUBLISH BUTTON
+========================================= */
+
+.publish-button {
+
+    width:
+        100%;
+
+    padding:
+        20px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+
+    background:
+        #fff;
+
+    color:
+        #000;
+
+    font-family:
+        inherit;
+
+    font-size:
+        9px;
+
+    letter-spacing:
+        3px;
+
+    cursor:
+        pointer;
+
+    transition:
+        opacity .3s ease;
+
+}
+
+
+.publish-button:hover {
+
+    opacity:
+        .8;
+
+}
+
+
+.publish-button:disabled {
+
+    opacity:
+        .4;
+
+    cursor:
+        not-allowed;
+
+}
+
+
+/* =========================================
+   NEWS SECTION
+========================================= */
+
+.news-section {
+
+    margin-top:
+        65px;
+
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    padding-bottom:
+        18px;
+
+    border-bottom:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .45;
+
+}
+
+
+/* =========================================
+   NEWS LIST
+========================================= */
+
+.news-list {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                320px,
+                1fr
+            )
+        );
+
+    gap:
+        30px;
+
+}
+
+
+/* =========================================
+   NEWS CARD
+========================================= */
+
+.news-card {
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    background:
+        #101010;
+
+    overflow:
+        hidden;
+
+}
+
+
+.news-card-image {
+
+    width:
+        100%;
+
+    aspect-ratio:
+        16 / 9;
+
+    background:
+        #151515;
+
+    overflow:
+        hidden;
+
+}
+
+
+.news-card-image img {
+
+    display:
+        block;
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        cover;
+
+}
+
+
+.news-placeholder {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .2;
+
+}
+
+
+.news-card-content {
+
+    padding:
+        22px;
+
+}
+
+
+.news-card-meta {
+
+    display:
+        flex;
+
+    gap:
+        10px;
+
+    margin-bottom:
+        10px;
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .4;
+
+    text-transform:
+        uppercase;
+
+}
+
+
+.news-card-content h3 {
+
+    font-size:
+        16px;
+
+    font-weight:
+        400;
+
+    letter-spacing:
+        .3px;
+
+}
+
+
+.news-card-content p {
+
+    margin-top:
+        10px;
+
+    overflow:
+        hidden;
+
+    display:
+        -webkit-box;
+
+    -webkit-line-clamp:
+        2;
+
+    -webkit-box-orient:
+        vertical;
+
+    font-size:
+        10px;
+
+    line-height:
+        1.7;
+
+    opacity:
+        .45;
+
+}
+
+
+.news-card-content small {
+
+    display:
+        block;
+
+    margin-top:
+        10px;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        .5px;
+
+    opacity:
+        .3;
+
+}
+
+
+.news-card-footer {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        12px;
+
+    margin-top:
+        18px;
+
+    padding-top:
+        14px;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        );
+
+}
+
+
+.news-status {
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        2px;
+
+    opacity:
+        .4;
+
+}
+
+
+.news-status.published {
+
+    opacity:
+        1;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .7
+        );
+
+}
+
+
+.news-status.hidden {
+
+    opacity:
+        1;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .3
+        );
+
+}
+
+
+.news-actions {
+
+    display:
+        flex;
+
+    gap:
+        8px;
+
+}
+
+
+.news-action {
+
+    padding:
+        8px 10px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+    background:
+        transparent;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .6
+        );
+
+    font-family:
+        inherit;
+
+    font-size:
+        7px;
+
+    letter-spacing:
+        1px;
+
+    cursor:
+        pointer;
+
+    transition:
+        background .25s ease,
+        color .25s ease,
+        border-color .25s ease;
+
+}
+
+
+.news-action:hover {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        );
+
+    color:
+        #ffffff;
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            .35
+        );
+
+}
+
+
+.news-action.delete:hover {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .1
+        );
+
+}
+
+
+/* =========================================
+   LOADING / EMPTY STATE
+========================================= */
+
+.loading-state,
+.empty-state {
+
+    padding:
+        70px 20px;
+
+    text-align:
+        center;
+
+    font-size:
+        8px;
+
+    letter-spacing:
+        3px;
+
+    opacity:
+        .35;
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (
+    max-width: 900px
+) {
+
+    .admin-sidebar {
+
+        width:
+            200px;
+
+    }
+
+
+    .admin-main {
+
+        width:
+            calc(
+                100% - 200px
+            );
+
+        margin-left:
+            200px;
+
+        padding:
+            40px;
+
+    }
+
+
+}
+
+
+@media (
+    max-width: 700px
+) {
+
+    .admin-sidebar {
+
+        position:
+            relative;
+
+        width:
+            100%;
+
+        height:
+            auto;
+
+        padding:
+            25px;
+
+        border-right:
+            0;
+
+        border-bottom:
+            1px solid
+            rgba(
+                255,
+                255,
+                255,
+                .08
+            );
+
+    }
+
+
+    .admin-layout {
+
+        display:
+            block;
+
+    }
+
+
+    .admin-nav {
+
+        flex-direction:
+            row;
+
+        flex-wrap:
+            wrap;
+
+        gap:
+            5px 20px;
+
+        margin-top:
+            35px;
+
+    }
+
+
+    .logout-button {
+
+        margin-top:
+            25px;
+
+    }
+
+
+    .admin-main {
+
+        width:
+            100%;
+
+        margin-left:
+            0;
+
+        padding:
+            35px 20px 70px;
+
+    }
+
+
+    .admin-header {
+
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .admin-header h1 {
+
+        font-size:
+            30px;
+
+    }
+
+
+    .news-form-section {
+
+        padding:
+            25px 20px;
+
+    }
+
+
+    .form-header {
+
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .form-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .news-list {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+

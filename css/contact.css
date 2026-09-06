@@ -1,0 +1,1399 @@
+/*
+    SAPPHIRE FILMS ENTERTAINMENT
+    CONTACT PAGE
+*/
+
+
+/* =========================================================
+   CONTACT HERO
+========================================================= */
+
+.contact-page-hero {
+
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        220px;
+
+    align-items: end;
+
+    padding:
+        0 7vw
+        100px;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.10);
+
+}
+
+
+.contact-page-title h1 {
+
+    margin: 0;
+
+    font-size:
+        clamp(
+            70px,
+            12vw,
+            180px
+        );
+
+    line-height: .82;
+
+    font-weight: 300;
+
+    letter-spacing:
+        -7px;
+
+}
+
+
+.contact-page-meta {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    align-self: end;
+
+    padding-bottom: 8px;
+
+}
+
+
+.contact-page-meta span {
+
+    font-size: 7px;
+
+    line-height: 1.5;
+
+    letter-spacing: 3px;
+
+    opacity: .4;
+
+}
+
+
+/* =========================================================
+   CONTACT INFORMATION
+========================================================= */
+
+.contact-page-info {
+
+    padding:
+        0 7vw;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.10);
+
+}
+
+
+.contact-page-content {
+
+    padding:
+        100px
+        0
+        120px;
+
+}
+
+
+.contact-page-intro {
+
+    max-width: 760px;
+
+    margin:
+        0 0 100px;
+
+    font-size:
+        clamp(
+            25px,
+            3vw,
+            46px
+        );
+
+    line-height: 1.18;
+
+    font-weight: 300;
+
+    letter-spacing: -1px;
+
+    opacity: .9;
+
+}
+
+
+.contact-details {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0, 1fr)
+        );
+
+    gap: 110px;
+
+}
+
+
+.contact-detail {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+}
+
+
+.contact-detail > span {
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+    opacity: .35;
+
+}
+
+
+.contact-detail a,
+.contact-detail p {
+
+    margin: 0;
+
+    max-width: 100%;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    letter-spacing: .3px;
+
+    color: #fff;
+
+    overflow-wrap: break-word;
+
+    word-break: break-word;
+
+}
+
+
+.contact-detail a {
+
+    position: relative;
+
+    width: fit-content;
+
+}
+
+
+.contact-detail a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -5px;
+
+    width: 100%;
+
+    height: 1px;
+
+    background:
+        rgba(255,255,255,.35);
+
+    transform:
+        scaleX(0);
+
+    transform-origin:
+        right;
+
+    transition:
+        transform .5s
+        cubic-bezier(.16,1,.3,1);
+
+}
+
+
+.contact-detail a:hover::after {
+
+    transform:
+        scaleX(1);
+
+    transform-origin:
+        left;
+
+}
+
+
+/* =========================================================
+   MAVERICK UNIT
+========================================================= */
+
+.contact-maverick-unit {
+
+    position: relative;
+
+    padding:
+        0 7vw;
+
+    background:
+        #090909;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.10);
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================================
+   MAVERICK CONTENT
+========================================================= */
+
+.contact-maverick-content {
+
+    padding:
+        125px
+        0
+        150px;
+
+}
+
+
+/* =========================================================
+   MAVERICK INTRO
+========================================================= */
+
+.contact-maverick-intro {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        300px;
+
+    align-items: end;
+
+    gap: 80px;
+
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.contact-maverick-eyebrow {
+
+    display: block;
+
+    margin-bottom: 30px;
+
+    font-size: 7px;
+
+    line-height: 1.5;
+
+    letter-spacing: 4px;
+
+    opacity: .38;
+
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.contact-maverick-title-block h2 {
+
+    margin: 0;
+
+    font-size:
+        clamp(
+            80px,
+            11vw,
+            175px
+        );
+
+    line-height: .76;
+
+    font-weight: 300;
+
+    letter-spacing:
+        -9px;
+
+    text-transform:
+        uppercase;
+
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.contact-maverick-description {
+
+    align-self: end;
+
+    padding-bottom: 5px;
+
+}
+
+
+.contact-maverick-description p {
+
+    max-width: 300px;
+
+    margin: 0 0 35px;
+
+    font-size: 13px;
+
+    line-height: 1.75;
+
+    letter-spacing: .2px;
+
+    opacity: .5;
+
+}
+
+
+.contact-maverick-mark {
+
+    display: block;
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+    opacity: .28;
+
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.contact-maverick-divider {
+
+    width: 100%;
+
+    height: 1px;
+
+    margin:
+        100px
+        0
+        65px;
+
+    background:
+        rgba(255,255,255,.12);
+
+}
+
+
+/* =========================================================
+   TEAM GRID
+========================================================= */
+
+.contact-maverick-members {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(220px, 1fr)
+        );
+
+    column-gap: 35px;
+
+    row-gap: 60px;
+
+}
+
+
+/* =========================================================
+   TEAM MEMBER
+========================================================= */
+
+.contact-maverick-member {
+
+    position: relative;
+
+    min-width: 0;
+
+}
+
+
+/* =========================================================
+   MEMBER IMAGE
+========================================================= */
+
+.contact-maverick-member-image {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio:
+        4 / 5;
+
+    overflow: hidden;
+
+    background:
+        #111;
+
+}
+
+
+.contact-maverick-member-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transform:
+        scale(1.03);
+
+    filter:
+        grayscale(100%)
+        contrast(1.03);
+
+    transition:
+        transform 1.2s
+        cubic-bezier(.16,1,.3,1),
+        filter .8s ease;
+
+}
+
+
+.contact-maverick-member:hover
+.contact-maverick-member-image img {
+
+    transform:
+        scale(1.075);
+
+    filter:
+        grayscale(0%)
+        contrast(1);
+
+}
+
+
+/* =========================================================
+   IMAGE OVERLAY
+========================================================= */
+
+.contact-maverick-member-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,0) 55%,
+            rgba(0,0,0,.45) 100%
+        );
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   NO IMAGE
+========================================================= */
+
+.contact-maverick-member-no-image {
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 400px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        #111;
+
+    font-size: 8px;
+
+    letter-spacing: 4px;
+
+    opacity: .25;
+
+}
+
+
+/* =========================================================
+   MEMBER INDEX
+========================================================= */
+
+.contact-maverick-member-index {
+
+    position: absolute;
+
+    top: 18px;
+
+    left: 18px;
+
+    z-index: 2;
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+    opacity: .65;
+
+}
+
+
+/* =========================================================
+   MEMBER INFORMATION
+========================================================= */
+
+.contact-maverick-member-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding-top: 18px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.16);
+
+}
+
+
+/* =========================================================
+   NAME
+========================================================= */
+
+.contact-maverick-member-name {
+
+    margin: 0;
+
+    font-size:
+        clamp(
+            22px,
+            2.2vw,
+            32px
+        );
+
+    line-height: 1;
+
+    font-weight: 400;
+
+    letter-spacing:
+        -1px;
+
+}
+
+
+/* =========================================================
+   ROLE
+========================================================= */
+
+.contact-maverick-member-role {
+
+    margin:
+        10px
+        0
+        0;
+
+    font-size: 7px;
+
+    line-height: 1.5;
+
+    letter-spacing: 3px;
+
+    opacity: .42;
+
+}
+
+
+/* =========================================================
+   BIO
+========================================================= */
+
+.contact-maverick-member-bio {
+
+    margin: 0;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+
+    letter-spacing: .2px;
+
+    opacity: .42;
+
+}
+
+
+/* =========================================================
+   LOADING / EMPTY / ERROR
+========================================================= */
+
+.contact-maverick-loading,
+.contact-maverick-empty,
+.contact-maverick-error {
+
+    grid-column:
+        1 / -1;
+
+    min-height: 250px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+    opacity: .35;
+
+}
+
+
+/* =========================================================
+   PROJECT CTA
+========================================================= */
+
+.contact-page-project {
+
+    min-height: 70vh;
+
+    padding:
+        0 7vw;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.10);
+
+}
+
+
+.contact-page-project-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding:
+        100px
+        0;
+
+}
+
+
+.contact-page-project-content p {
+
+    margin:
+        0 0 30px;
+
+    font-size: 7px;
+
+    letter-spacing: 4px;
+
+    opacity: .35;
+
+}
+
+
+.contact-page-project-content h2 {
+
+    margin:
+        0 0 60px;
+
+    font-size:
+        clamp(
+            70px,
+            11vw,
+            160px
+        );
+
+    line-height: .82;
+
+    font-weight: 300;
+
+    letter-spacing:
+        -7px;
+
+}
+
+
+.contact-page-project-content a {
+
+    width: fit-content;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    opacity: .6;
+
+    transition:
+        opacity .3s ease,
+        transform .4s
+        cubic-bezier(.16,1,.3,1);
+
+}
+
+
+.contact-page-project-content a:hover {
+
+    opacity: 1;
+
+    transform:
+        translateX(8px);
+
+}
+
+
+.contact-page-project-content a.contact-page-secondary-link {
+
+    margin-top: 22px;
+
+    opacity: .4;
+
+}
+
+
+.contact-page-project-content a.contact-page-secondary-link:hover {
+
+    opacity: .8;
+
+}
+
+
+/* =========================================================
+   CONTACT FOOTER
+========================================================= */
+
+.contact-page-footer {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr
+        1fr;
+
+    align-items: center;
+
+    gap: 30px;
+
+    padding:
+        55px 7vw;
+
+}
+
+
+.contact-page-footer img {
+
+    display: block;
+
+    height: 100px;
+
+    width: auto;
+
+}
+
+
+.contact-page-footer > div:nth-child(2) {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+}
+
+
+.contact-page-footer span,
+.contact-page-footer a {
+
+    font-size: 7px;
+
+    letter-spacing: 2px;
+
+    opacity: .35;
+
+}
+
+
+.contact-page-footer a {
+
+    transition:
+        opacity .3s ease;
+
+}
+
+
+.contact-page-footer a:hover {
+
+    opacity: 1;
+
+}
+
+
+.contact-page-footer > div:last-child {
+
+    text-align: right;
+
+}
+
+
+.contact-page-footer a[data-social] {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,.07);
+
+    opacity: 1;
+
+    transition: background .3s ease, transform .3s ease;
+
+}
+
+.contact-page-footer a[data-social] svg {
+
+    width: 18px;
+
+    height: 18px;
+
+    color: #ffffff;
+
+}
+
+.contact-page-footer a[data-social]:hover {
+
+    background: rgba(255,255,255,.16);
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (
+    max-width: 900px
+) {
+
+    .contact-page-hero {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        min-height: 100svh;
+
+        padding:
+            0 6vw
+            80px;
+
+    }
+
+
+    .contact-page-meta {
+
+        margin-top: 45px;
+
+    }
+
+
+    .contact-page-info,
+    .contact-maverick-unit,
+    .contact-page-project {
+
+        padding-left:
+            6vw;
+
+        padding-right:
+            6vw;
+
+    }
+
+
+    .contact-details {
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+
+        gap: 50px;
+
+    }
+
+
+    .contact-maverick-content {
+
+        padding-left:
+            50px;
+
+    }
+
+
+    .contact-maverick-intro {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            45px;
+
+    }
+
+
+    .contact-maverick-title-block h2 {
+
+        font-size:
+            clamp(
+                70px,
+                11vw,
+                120px
+            );
+
+    }
+
+
+    .contact-maverick-description {
+
+        max-width:
+            450px;
+
+    }
+
+
+    .contact-maverick-members {
+
+        grid-template-columns:
+            repeat(
+                auto-fill,
+                minmax(180px, 1fr)
+            );
+
+        gap:
+            70px
+            25px;
+
+    }
+
+
+    .contact-maverick-member-info {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            18px;
+
+    }
+
+
+    .contact-page-project-content {
+
+        padding-left:
+            50px;
+
+    }
+
+
+    .contact-page-footer {
+
+        grid-template-columns:
+            1fr
+            1fr;
+
+    }
+
+
+    .contact-page-footer > div:last-child {
+
+        grid-column:
+            1 / -1;
+
+        text-align:
+            left;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (
+    max-width: 600px
+) {
+
+    .contact-page-hero {
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        justify-content: flex-end;
+
+        min-height: 100svh;
+
+        padding:
+            0 6vw
+            60px;
+
+    }
+
+
+    .contact-page-title h1 {
+
+        font-size:
+            clamp(
+                52px,
+                15vw,
+                90px
+            );
+
+        letter-spacing:
+            -4px;
+
+    }
+
+
+    .contact-page-meta {
+
+        width: 100%;
+
+        margin-top: 45px;
+
+    }
+
+
+    .contact-page-info,
+    .contact-maverick-unit,
+    .contact-page-project {
+
+        display:
+            block;
+
+        padding:
+            0 6vw;
+
+    }
+
+
+    .contact-page-content,
+    .contact-maverick-content,
+    .contact-page-project-content {
+
+        padding:
+            65px
+            0
+            80px;
+
+    }
+
+
+    .contact-page-intro {
+
+        margin-bottom:
+            65px;
+
+        font-size:
+            25px;
+
+        line-height:
+            1.25;
+
+        letter-spacing:
+            -.5px;
+
+    }
+
+
+    .contact-details {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            45px;
+
+    }
+
+
+    /* ===============================
+       MAVERICK MOBILE
+    ================================ */
+
+    .contact-maverick-content {
+
+        padding-top:
+            75px;
+
+        padding-bottom:
+            90px;
+
+    }
+
+
+    .contact-maverick-intro {
+
+        gap:
+            40px;
+
+    }
+
+
+    .contact-maverick-eyebrow {
+
+        margin-bottom:
+            22px;
+
+    }
+
+
+    .contact-maverick-title-block h2 {
+
+        font-size:
+            clamp(
+                62px,
+                18vw,
+                100px
+            );
+
+        line-height:
+            .78;
+
+        letter-spacing:
+            -5px;
+
+    }
+
+
+    .contact-maverick-description p {
+
+        font-size:
+            12px;
+
+        line-height:
+            1.7;
+
+    }
+
+
+    .contact-maverick-divider {
+
+        margin:
+            70px
+            0
+            45px;
+
+    }
+
+
+    .contact-maverick-members {
+
+        grid-template-columns:
+            1fr;
+
+        row-gap:
+            65px;
+
+    }
+
+
+    .contact-maverick-member-image {
+
+        aspect-ratio:
+            4 / 5;
+
+    }
+
+
+    .contact-maverick-member-info {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            15px;
+
+        padding-top:
+            16px;
+
+    }
+
+
+    .contact-maverick-member-name {
+
+        font-size:
+            24px;
+
+    }
+
+
+    .contact-maverick-member-role {
+
+        margin-top:
+            8px;
+
+    }
+
+
+    .contact-maverick-member-bio {
+
+        max-width:
+            100%;
+
+        font-size:
+            10px;
+
+    }
+
+
+    .contact-maverick-loading,
+    .contact-maverick-empty,
+    .contact-maverick-error {
+
+        min-height:
+            180px;
+
+        text-align:
+            center;
+
+    }
+
+
+    /* ===============================
+       PROJECT CTA
+    ================================ */
+
+    .contact-page-project {
+
+        min-height:
+            65vh;
+
+    }
+
+
+    .contact-page-project-content h2 {
+
+        margin-bottom:
+            45px;
+
+        font-size:
+            clamp(
+                60px,
+                17vw,
+                90px
+            );
+
+        letter-spacing:
+            -5px;
+
+    }
+
+
+    /* ===============================
+       FOOTER
+    ================================ */
+
+    .contact-page-footer {
+
+        display:
+            flex;
+
+        flex-direction:
+            column;
+
+        align-items:
+            flex-start;
+
+        gap:
+            25px;
+
+        padding:
+            35px 6vw;
+
+    }
+
+
+    .contact-page-footer > div:nth-child(2) {
+
+        justify-content:
+            flex-start;
+
+        flex-wrap:
+            wrap;
+
+    }
+
+
+    .contact-page-footer > div:last-child {
+
+        text-align:
+            left;
+
+    }
+
+}

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Maverick Unit — Sapphire Films Entertainment
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+    <link
+        rel="stylesheet"
+        href="css/maverick.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="admin-sidebar">
+
+            <div class="admin-logo">
+
+                SAPPHIRE
+
+                <span>
+                    FILMS ENTERTAINMENT
+                </span>
+
+            </div>
+
+
+            <nav class="admin-nav">
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+                    <span class="nav-number">01</span>
+                    <span>DASHBOARD</span>
+                </a>
+
+                <a
+                    href="projects.html"
+                    class="nav-item"
+                >
+                    <span class="nav-number">02</span>
+                    <span>PROJECTS</span>
+                </a>
+
+                <a
+                    href="news.html"
+                    class="nav-item"
+                >
+                    <span class="nav-number">03</span>
+                    <span>NEWS</span>
+                </a>
+
+                <a
+                    href="media.html"
+                    class="nav-item"
+                >
+                    <span class="nav-number">04</span>
+                    <span>MEDIA</span>
+                </a>
+
+                <a
+                    href="maverick.html"
+                    class="nav-item active"
+                >
+                    <span class="nav-number">05</span>
+                    <span>MAVERICK UNIT</span>
+                </a>
+
+                <a
+                    href="content.html"
+                    class="nav-item"
+                >
+                    <span class="nav-number">06</span>
+                    <span>CONTENT</span>
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-admin-block">
+
+                    <span class="sidebar-label">LOGGED IN AS</span>
+
+                    <span
+                        id="sidebar-admin-name"
+                        class="sidebar-admin"
+                    >ADMIN</span>
+
+                </div>
+
+
+                <button
+                    id="logout-button"
+                    class="logout-button"
+                    type="button"
+                >
+                    LOG OUT
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =========================
+             MAIN
+        ========================== -->
+
+        <main class="admin-main">
+
+
+        <!-- =========================
+             PAGE HEADER
+        ========================== -->
+
+        <section class="page-heading">
+
+            <div>
+
+                <div class="eyebrow">
+                    SAPPHIRE / TEAM
+                </div>
+
+                <h1>
+                    MAVERICK UNIT
+                </h1>
+
+                <p>
+                    Manage the people behind
+                    Sapphire Films Entertainment.
+                </p>
+
+            </div>
+
+
+            <button
+                id="add-member-button"
+                class="primary-button"
+                type="button"
+            >
+                + ADD MEMBER
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             STATUS
+        ========================== -->
+
+        <div
+            id="status-message"
+            class="status-message"
+        ></div>
+
+
+
+        <!-- =========================
+             MEMBERS
+        ========================== -->
+
+        <section class="members-section">
+
+            <div class="section-header">
+
+                <span>
+                    TEAM MEMBERS
+                </span>
+
+                <span
+                    id="member-count"
+                    class="member-count"
+                >
+                    00
+                </span>
+
+            </div>
+
+
+            <div
+                id="members-grid"
+                class="members-grid"
+            >
+
+                <div class="loading-state">
+                    LOADING MAVERICK UNIT
+                </div>
+
+            </div>
+
+        </section>
+
+        </main>
+
+
+    </div>
+
+
+
+    <!-- =========================
+         MEMBER MODAL
+    ========================== -->
+
+    <div
+        id="member-modal"
+        class="modal"
+    >
+
+        <div class="modal-backdrop"></div>
+
+
+        <div class="modal-panel">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <div class="modal-eyebrow">
+                        MAVERICK UNIT
+                    </div>
+
+                    <h2 id="modal-title">
+                        ADD MEMBER
+                    </h2>
+
+                </div>
+
+
+                <button
+                    id="close-modal"
+                    class="close-button"
+                    type="button"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+
+            <!-- =========================
+                 FORM
+            ========================== -->
+
+            <form
+                id="member-form"
+                class="member-form"
+            >
+
+                <input
+                    type="hidden"
+                    id="member-id"
+                >
+
+
+                <!-- =========================
+                     NAME
+                ========================== -->
+
+                <div class="form-group">
+
+                    <label for="member-name">
+                        NAME
+                    </label>
+
+                    <input
+                        type="text"
+                        id="member-name"
+                        placeholder="Enter member name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- =========================
+                     ROLE
+                ========================== -->
+
+                <div class="form-group">
+
+                    <label for="member-role">
+                        ROLE / DESIGNATION
+                    </label>
+
+                    <input
+                        type="text"
+                        id="member-role"
+                        placeholder="Creative Director / Cinematographer / Editor..."
+                    >
+
+                </div>
+
+
+
+                <!-- =========================
+                     BIO
+                ========================== -->
+
+                <div class="form-group">
+
+                    <label for="member-bio">
+                        BIO
+                    </label>
+
+                    <textarea
+                        id="member-bio"
+                        rows="5"
+                        placeholder="Short description about the member..."
+                    ></textarea>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MEMBER IMAGE
+                ========================== -->
+
+                <div class="form-group member-image-group">
+
+                    <label>
+                        MEMBER IMAGE
+                    </label>
+
+
+                    <!--
+                        Hidden file input.
+
+                        The visible CHOOSE IMAGE button
+                        below opens this input.
+                    -->
+
+                    <input
+                        type="file"
+                        id="member-image-file"
+                        accept="image/jpeg,image/png,image/webp,image/gif"
+                        hidden
+                    >
+
+
+                    <button
+                        type="button"
+                        id="choose-member-image"
+                        class="image-upload-button"
+                    >
+                        CHOOSE IMAGE +
+                    </button>
+
+
+                    <!--
+                        Hidden value containing the
+                        uploaded image URL.
+                    -->
+
+                    <input
+                        type="hidden"
+                        id="member-image"
+                    >
+
+
+                    <!-- =========================
+                         UPLOAD STATUS
+                    ========================== -->
+
+                    <div
+                        id="member-image-status"
+                        class="member-image-status"
+                    >
+                        NO IMAGE SELECTED
+                    </div>
+
+
+                    <!-- =========================
+                         IMAGE PREVIEW
+                    ========================== -->
+
+                    <div
+                        id="member-image-preview"
+                        class="member-image-preview"
+                        hidden
+                    >
+
+                        <img
+                            id="member-image-preview-img"
+                            src=""
+                            alt="Member preview"
+                        >
+
+                    </div>
+
+
+                    <small>
+                        Upload a JPG, PNG, WEBP or GIF photo from your laptop.
+                        Maximum 20 MB.
+                    </small>
+
+                </div>
+
+
+
+                <!-- =========================
+                     ORDER / STATUS
+                ========================== -->
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="member-order">
+                            DISPLAY ORDER
+                        </label>
+
+                        <input
+                            type="number"
+                            id="member-order"
+                            value="0"
+                            min="0"
+                        >
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="member-published">
+                            STATUS
+                        </label>
+
+                        <select
+                            id="member-published"
+                        >
+
+                            <option value="1">
+                                PUBLISHED
+                            </option>
+
+                            <option value="0">
+                                HIDDEN
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =========================
+                     FORM ACTIONS
+                ========================== -->
+
+                <div class="form-actions">
+
+                    <button
+                        type="button"
+                        id="cancel-button"
+                        class="secondary-button"
+                    >
+                        CANCEL
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        id="save-button"
+                        class="primary-button"
+                    >
+                        SAVE MEMBER
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <script
+        src="js/maverick.js"
+    ></script>
+
+
+</body>
+
+</html>

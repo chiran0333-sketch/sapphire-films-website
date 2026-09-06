@@ -1,0 +1,2622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        News — Sapphire Films Entertainment
+    </title>
+
+    <link rel="icon" type="image/png" href="../assets/logos/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+
+
+    <meta
+        name="description"
+        content="Latest news and updates from Sapphire Films Entertainment."
+    >
+
+
+    <style>
+
+        /* =========================================
+           RESET
+        ========================================== */
+
+        * {
+
+            margin:
+                0;
+
+            padding:
+                0;
+
+            box-sizing:
+                border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior:
+                smooth;
+
+        }
+
+
+        body {
+
+            background:
+                #050505;
+
+            color:
+                #ffffff;
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            overflow-x:
+                hidden;
+
+        }
+
+
+        a {
+
+            color:
+                inherit;
+
+            text-decoration:
+                none;
+
+        }
+
+
+        img {
+
+            display:
+                block;
+
+            max-width:
+                100%;
+
+        }
+
+
+        /* =========================================
+           HEADER
+        ========================================== */
+
+        .site-header {
+
+            position:
+                fixed;
+
+            top:
+                0;
+
+            left:
+                0;
+
+            width:
+                100%;
+
+            z-index:
+                1000;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            padding:
+                28px
+                40px;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(0,0,0,.75),
+                    rgba(0,0,0,0)
+                );
+
+        }
+
+
+        .logo {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            font-size:
+                18px;
+
+            font-weight:
+                600;
+
+            letter-spacing:
+                3px;
+
+        }
+
+
+        .logo img {
+
+            display:
+                block;
+
+            height:
+                100px;
+
+            width:
+                auto;
+
+        }
+
+
+        .logo span {
+
+            display:
+                block;
+
+            margin-top:
+                6px;
+
+            font-size:
+                8px;
+
+            font-weight:
+                400;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .5;
+
+        }
+
+
+        .main-nav {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            gap:
+                35px;
+
+        }
+
+
+        .main-nav a {
+
+            position:
+                relative;
+
+            font-size:
+                11px;
+
+            letter-spacing:
+                2px;
+
+        }
+
+
+        .main-nav a::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            left:
+                0;
+
+            bottom:
+                -6px;
+
+            width:
+                100%;
+
+            height:
+                1px;
+
+            background:
+                #ffffff;
+
+            transform:
+                scaleX(0);
+
+            transform-origin:
+                right;
+
+            transition:
+                transform
+                .4s
+                ease;
+
+        }
+
+
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+
+            transform:
+                scaleX(1);
+
+            transform-origin:
+                left;
+
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================== */
+
+        .page-hero {
+
+            position:
+                relative;
+
+            min-height:
+                100vh;
+
+            display:
+                flex;
+
+            align-items:
+                flex-end;
+
+            padding:
+                0
+                7vw
+                80px;
+
+            overflow:
+                hidden;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        .page-hero-media {
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            z-index:
+                0;
+
+            background:
+                #050505;
+
+            overflow:
+                hidden;
+
+            pointer-events:
+                none;
+
+        }
+
+
+        .page-hero-media::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(5,5,5,.96) 0%,
+                    rgba(5,5,5,.58) 45%,
+                    rgba(5,5,5,.35) 100%
+                );
+
+            z-index:
+                2;
+
+        }
+
+
+        .page-hero-media img,
+        .page-hero-media video {
+
+            position:
+                absolute;
+
+            inset:
+                0;
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            object-fit:
+                cover;
+
+            opacity:
+                .55;
+
+        }
+
+
+        .page-hero-content {
+
+            position:
+                relative;
+
+            z-index:
+                3;
+
+            width:
+                100%;
+
+        }
+
+
+        .hero-eyebrow {
+
+            margin-bottom:
+                20px;
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                4px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .page-hero h1 {
+
+            font-size:
+                clamp(
+                    70px,
+                    13vw,
+                    190px
+                );
+
+            line-height:
+                .85;
+
+            font-weight:
+                300;
+
+            letter-spacing:
+                -8px;
+
+        }
+
+
+        .hero-description {
+
+            max-width:
+                520px;
+
+            margin-top:
+                40px;
+
+            font-size:
+                13px;
+
+            line-height:
+                1.7;
+
+            opacity:
+                .5;
+
+        }
+
+
+        /* =========================================
+           NEWS SECTION
+        ========================================== */
+
+        .news-section {
+
+            padding:
+                100px
+                7vw
+                120px;
+
+        }
+
+
+        .section-top {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            padding-bottom:
+                18px;
+
+            margin-bottom:
+                55px;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .12
+                );
+
+        }
+
+
+        .section-label {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .news-count {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .35;
+
+        }
+
+
+        /* =========================================
+           NEWS FEED
+        ========================================== */
+
+        .news-feed {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(
+                    2,
+                    minmax(0, 1fr)
+                );
+
+            gap:
+                60px 40px;
+
+        }
+
+
+        .news-feed-item {
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            opacity:
+                0;
+
+            transform:
+                translateY(30px);
+
+            animation:
+                newsItemIn
+                .8s
+                cubic-bezier(.2,.7,.2,1)
+                both;
+
+        }
+
+
+        @keyframes newsItemIn {
+
+            to {
+
+                opacity:
+                    1;
+
+                transform:
+                    translateY(0);
+
+            }
+
+        }
+
+
+        .news-feed-image {
+
+            position:
+                relative;
+
+            width:
+                100%;
+
+            aspect-ratio:
+                16 / 11;
+
+            overflow:
+                hidden;
+
+            background:
+                #111111;
+
+        }
+
+
+        .news-feed-image img {
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            object-fit:
+                cover;
+
+        }
+
+
+        .news-feed-no-image {
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .3;
+
+        }
+
+
+        .news-feed-body {
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            margin-top:
+                24px;
+
+            min-width:
+                0;
+
+        }
+
+
+        .news-feed-date {
+
+            font-size:
+                9px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .45;
+
+        }
+
+
+        .news-feed-title {
+
+            margin-top:
+                16px;
+
+            font-size:
+                26px;
+
+            font-weight:
+                500;
+
+            line-height:
+                1.15;
+
+            letter-spacing:
+                -.5px;
+
+        }
+
+
+        .news-feed-description {
+
+            margin-top:
+                20px;
+
+            max-width:
+                620px;
+
+            font-size:
+                14px;
+
+            line-height:
+                1.75;
+
+            opacity:
+                .58;
+
+        }
+
+
+        .news-feed-link {
+
+            display:
+                inline-block;
+
+            margin-top:
+                26px;
+
+            padding-bottom:
+                8px;
+
+            width:
+                fit-content;
+
+            border-bottom:
+                1px solid
+                #ffffff;
+
+            font-size:
+                9px;
+
+            letter-spacing:
+                2px;
+
+            transition:
+                opacity
+                .3s
+                ease,
+                transform
+                .35s
+                ease;
+
+        }
+
+
+        .news-feed-link:hover {
+
+            opacity:
+                .65;
+
+            transform:
+                translateX(6px);
+
+        }
+
+
+        /*
+            HIGHLIGHT
+            Applied briefly when a specific
+            news item is opened via ?id=
+        */
+
+        .news-feed-item.is-highlighted {
+
+            outline:
+                1px solid
+                rgba(255,255,255,.4);
+
+            outline-offset:
+                18px;
+
+        }
+
+
+        /* =========================================
+           EMPTY / ERROR
+        ========================================== */
+
+        .empty-state,
+        .error-state {
+
+            min-height:
+                300px;
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            text-align:
+                center;
+
+            gap:
+                15px;
+
+            font-size:
+                9px;
+
+            line-height:
+                2;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .45;
+
+        }
+
+
+        .empty-state strong,
+        .error-state strong {
+
+            font-size:
+                10px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                1;
+
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================== */
+
+        .site-footer {
+
+            padding:
+                110px
+                7vw
+                55px;
+
+            border-top:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        .footer-top {
+
+            display:
+                flex;
+
+            align-items:
+                flex-start;
+
+            justify-content:
+                space-between;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                40px;
+
+            padding-bottom:
+                40px;
+
+            border-bottom:
+                1px solid
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .08
+                );
+
+        }
+
+
+        .footer-logo {
+
+            font-size:
+                16px;
+
+            letter-spacing:
+                4px;
+
+        }
+
+
+        .footer-logo img {
+
+            display:
+                block;
+
+            height:
+                150px;
+
+            width:
+                auto;
+
+        }
+
+
+        .footer-logo span {
+
+            display:
+                block;
+
+            margin-top:
+                8px;
+
+            font-size:
+                6px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .4;
+
+        }
+
+
+        .footer-nav {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                22px;
+
+        }
+
+
+        .footer-nav a {
+
+            font-size:
+                8px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .5;
+
+            transition:
+                opacity .3s ease;
+
+        }
+
+
+        .footer-nav a:hover {
+
+            opacity:
+                1;
+
+        }
+
+
+        .footer-social {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                14px;
+
+        }
+
+
+        .footer-social a {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            width:
+                46px;
+
+            height:
+                46px;
+
+            border-radius:
+                12px;
+
+            background:
+                rgba(255,255,255,.07);
+
+            opacity:
+                1;
+
+            transition:
+                background .3s ease, transform .3s ease;
+
+        }
+
+
+        .footer-social a svg {
+
+            width:
+                20px;
+
+            height:
+                20px;
+
+            color:
+                #ffffff;
+
+        }
+
+
+        .footer-social a:hover {
+
+            background:
+                rgba(255,255,255,.16);
+
+            transform:
+                translateY(-2px);
+
+        }
+
+
+        .footer-bottom {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            gap:
+                15px;
+
+            padding-top:
+                22px;
+
+            font-size:
+                7px;
+
+            letter-spacing:
+                2px;
+
+            opacity:
+                .3;
+
+        }
+
+
+        .footer-bottom a {
+
+            opacity:
+                1;
+
+            transition:
+                opacity .3s ease;
+
+        }
+
+
+        .footer-bottom a:hover {
+
+            opacity:
+                .6;
+
+        }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================== */
+
+        @media (
+            max-width: 800px
+        ) {
+
+            .site-header {
+
+                padding:
+                    22px
+                    25px;
+
+            }
+
+
+            .logo img {
+
+                height:
+                    70px;
+
+            }
+
+
+            .main-nav {
+
+                gap:
+                    18px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size:
+                    7px;
+
+            }
+
+
+            .page-hero {
+
+                min-height:
+                    100svh;
+
+                padding:
+                    0
+                    25px
+                    60px;
+
+            }
+
+
+            .page-hero h1 {
+
+                letter-spacing:
+                    -4px;
+
+            }
+
+
+            .news-section {
+
+                padding:
+                    80px
+                    25px
+                    90px;
+
+            }
+
+
+            .news-feed {
+
+                grid-template-columns:
+                    1fr;
+
+                gap:
+                    50px;
+
+            }
+
+
+            .news-feed-item.is-highlighted {
+
+                outline-offset:
+                    10px;
+
+            }
+
+
+            .news-feed-title {
+
+                font-size:
+                    21px;
+
+            }
+
+
+            .site-footer {
+
+                padding:
+                    60px
+                    25px
+                    30px;
+
+            }
+
+
+            .footer-top {
+
+                flex-direction:
+                    column;
+
+                gap:
+                    25px;
+
+            }
+
+
+            .footer-bottom {
+
+                flex-direction:
+                    column;
+
+                align-items:
+                    flex-start;
+
+                gap:
+                    12px;
+
+            }
+
+        }
+
+
+        @media (
+            max-width: 500px
+        ) {
+
+            .logo {
+
+                font-size:
+                    12px;
+
+            }
+
+
+            .logo img {
+
+                height:
+                    44px;
+
+            }
+
+
+            .main-nav {
+
+                gap:
+                    12px;
+
+            }
+
+
+            .main-nav a {
+
+                font-size:
+                    6px;
+
+                letter-spacing:
+                    1px;
+
+            }
+
+
+            .page-hero h1 {
+
+                font-size:
+                    65px;
+
+            }
+
+
+            .hero-description {
+
+                font-size:
+                    11px;
+
+            }
+
+        }
+
+
+        /* =========================================
+           PAGE TRANSITION
+        ========================================== */
+
+        body {
+
+            animation:
+                pageFadeIn
+                .6s
+                ease
+                both;
+
+        }
+
+
+        @keyframes pageFadeIn {
+
+            from {
+
+                opacity:
+                    0;
+
+            }
+
+            to {
+
+                opacity:
+                    1;
+
+            }
+
+        }
+
+
+        @media (
+            prefers-reduced-motion: reduce
+        ) {
+
+            *,
+            *::before,
+            *::after {
+
+                animation-duration:
+                    .01ms !important;
+
+                animation-iteration-count:
+                    1 !important;
+
+                transition-duration:
+                    .01ms !important;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="site-header">
+
+
+        <a
+            href="../index.html"
+            class="logo"
+        >
+
+            <img data-site-logo
+                src="../assets/logos/sapphire-logo-header.png"
+                alt="Sapphire Films Entertainment"
+            >
+
+        </a>
+
+
+        <nav class="main-nav">
+
+
+            <a
+                href="../index.html"
+            >
+                HOME
+            </a>
+
+
+            <a
+                href="films.html"
+            >
+                FILMS
+            </a>
+
+
+            <a
+                href="commercials.html"
+            >
+                COMMERCIALS
+            </a>
+
+
+            <a
+                href="../index.html#team"
+            >
+                TEAM
+            </a>
+
+
+            <a
+                href="news.html"
+                class="active"
+            >
+                NEWS
+            </a>
+
+
+            <a
+                href="about.html"
+            >
+                ABOUT
+            </a>
+
+
+            <a
+                href="contact.html"
+            >
+                CONTACT
+            </a>
+
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+
+    <section
+        class="page-hero"
+        id="news-hero"
+    >
+
+
+        <div
+            id="news-hero-media"
+            class="page-hero-media"
+            aria-hidden="true"
+        ></div>
+
+
+        <div
+            class="page-hero-content"
+        >
+
+
+            <p
+                class="hero-eyebrow"
+            >
+                SAPPHIRE / NEWS
+            </p>
+
+
+            <h1 id="news-heading">
+                NEWS
+            </h1>
+
+
+            <p
+                class="hero-description"
+            >
+                Announcements, releases and behind-the-scenes
+                moments from the Sapphire Films Entertainment studio.
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         NEWS
+    ========================================== -->
+
+    <main
+        class="news-section"
+    >
+
+
+        <div
+            class="section-top"
+        >
+
+
+            <span
+                class="section-label"
+            >
+                ALL NEWS
+            </span>
+
+
+            <span
+                id="news-count"
+                class="news-count"
+            >
+                —
+            </span>
+
+
+        </div>
+
+
+        <div
+            id="news-feed"
+            class="news-feed"
+        >
+
+
+            <div
+                class="loading-state"
+            >
+                LOADING NEWS
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer
+        class="site-footer"
+    >
+
+        <div class="footer-top">
+
+            <div
+                class="footer-logo"
+            >
+
+                <img data-site-logo
+                    src="../assets/logos/sapphire-logo-v2.png"
+                    alt="Sapphire Films Entertainment"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <nav class="footer-nav">
+
+                <a href="films.html">FILMS</a>
+
+                <a href="commercials.html">COMMERCIALS</a>
+
+                <a href="../index.html#team">TEAM</a>
+
+                <a href="about.html">ABOUT</a>
+
+                <a href="contact.html">CONTACT</a>
+
+            </nav>
+
+
+            <nav class="footer-social" aria-label="Social media">
+
+                <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+
+                <a data-social="linkedin" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.66 4.77 6.11V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.97V21h-4V9Z"/></svg></a>
+
+                <a data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.6-.46-5.33a2.9 2.9 0 0 0-2.05-2.05C18.76 4.15 12 4.15 12 4.15s-6.76 0-8.49.47A2.9 2.9 0 0 0 1.46 6.67C1 8.4 1 12 1 12s0 3.6.46 5.33a2.9 2.9 0 0 0 2.05 2.05C5.24 19.85 12 19.85 12 19.85s6.76 0 8.49-.47a2.9 2.9 0 0 0 2.05-2.05C23 15.6 23 12 23 12ZM9.75 15.02V8.98L15.5 12l-5.75 3.02Z"/></svg></a>
+
+                <a data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.17 2.09 15.89 2 14.54 2 11.7 2 9.75 3.66 9.75 6.7V9.5H6.5v4h3.25V22h4.25V13.5Z"/></svg></a>
+
+                <a data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21.5l-7.5 8.57L23 22h-6.828l-5.35-6.99L4.7 22H1.44l8.03-9.18L1 2h6.994l4.84 6.4L18.244 2Zm-1.198 18h1.833L7.05 3.94H5.08L17.046 20Z"/></svg></a>
+
+            </nav>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 SAPPHIRE FILMS ENTERTAINMENT
+            </span>
+
+            <span>
+                BENGALURU / INDIA
+            </span>
+
+            <a href="privacy.html">
+                PRIVACY &amp; COOKIES
+            </a>
+
+        </div>
+
+
+    </footer>
+
+
+    <script src="../js/cookie-consent.js"></script>
+
+    <script src="../js/social-links.js"></script>
+
+    <script src="../js/site-logo.js"></script>
+
+
+
+    <!-- =========================================
+         SCRIPT
+    ========================================== -->
+
+    <script>
+
+        /* =========================================
+           API
+        ========================================== */
+
+        const API_URL =
+            window.location.hostname === "localhost" ||
+            window.location.hostname === "127.0.0.1"
+
+                ?
+
+                "http://localhost:3000"
+
+                :
+
+                "";
+
+
+        /* =========================================
+           ELEMENTS
+        ========================================== */
+
+        const newsFeed =
+            document.getElementById(
+                "news-feed"
+            );
+
+
+        const newsCount =
+            document.getElementById(
+                "news-count"
+            );
+
+
+        /* =========================================
+           MEDIA URL
+        ========================================== */
+
+        function getMediaURL(
+            url
+        ) {
+
+            if (
+                !url
+            ) {
+
+                return "";
+
+            }
+
+
+            if (
+                url.startsWith(
+                    "http://"
+                )
+
+                ||
+
+                url.startsWith(
+                    "https://"
+                )
+            ) {
+
+                return url;
+
+            }
+
+
+            if (
+                url.startsWith(
+                    "/"
+                )
+            ) {
+
+                return `${API_URL}${url}`;
+
+            }
+
+
+            return url;
+
+        }
+
+
+        /* =========================================
+           ESCAPE HTML
+        ========================================== */
+
+        function escapeHTML(
+            value
+        ) {
+
+            const div =
+                document.createElement(
+                    "div"
+                );
+
+
+            div.textContent =
+                value || "";
+
+
+            return div.innerHTML;
+
+        }
+
+
+        /* =========================================
+           LOAD PAGE HEADING
+        ========================================== */
+
+        async function loadPageHeading() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/content`
+                    );
+
+
+                if (!response.ok) {
+                    return;
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                const field =
+                    data?.content?.news;
+
+
+                if (!field || !field.text) {
+                    return;
+                }
+
+
+                const heading =
+                    document.getElementById(
+                        "news-heading"
+                    );
+
+
+                if (heading) {
+
+                    heading.textContent =
+                        field.text;
+
+
+                    if (field.fontSize) {
+                        heading.style.fontSize = field.fontSize;
+                    }
+
+
+                    if (field.alignment) {
+                        heading.style.textAlign = field.alignment;
+                    }
+
+                }
+
+            }
+
+            catch (error) {
+
+                console.log(
+                    "Could not load page heading."
+                );
+
+            }
+
+        }
+
+
+        /* =========================================
+           LOAD NEWS HERO MEDIA
+        ========================================== */
+
+        async function loadNewsHero() {
+
+            const newsHeroMedia =
+                document.getElementById(
+                    "news-hero-media"
+                );
+
+
+            if (
+                !newsHeroMedia
+            ) {
+
+                return;
+
+            }
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/uploads/site`,
+                        {
+
+                            method:
+                                "GET",
+
+                            cache:
+                                "no-store"
+
+                        }
+                    );
+
+
+                if (
+                    !response.ok
+                ) {
+
+                    throw new Error(
+                        `Site media API returned ${response.status}`
+                    );
+
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                if (
+                    !data ||
+                    !data.success ||
+                    !Array.isArray(
+                        data.media
+                    )
+                ) {
+
+                    throw new Error(
+                        "Invalid site media response."
+                    );
+
+                }
+
+
+                const newsHero =
+                    data.media.find(
+                        media =>
+                            media.slot ===
+                            "news_hero"
+                    );
+
+
+                /*
+                    Nothing assigned.
+
+                    Keep the original black
+                    News hero.
+                */
+
+                if (
+                    !newsHero ||
+                    !newsHero.url
+                ) {
+
+                    return;
+
+                }
+
+
+                const mediaURL =
+                    getMediaURL(
+                        newsHero.url
+                    );
+
+
+                const cacheVersion =
+                    newsHero.updated_at
+                        ?
+
+                        encodeURIComponent(
+                            newsHero.updated_at
+                        )
+
+                        :
+
+                        Date.now();
+
+
+                const finalURL =
+                    `${mediaURL}${
+                        mediaURL.includes("?")
+                            ? "&"
+                            : "?"
+                    }v=${cacheVersion}`;
+
+
+                newsHeroMedia.innerHTML =
+                    "";
+
+
+                if (
+                    newsHero.media_type ===
+                    "video"
+                ) {
+
+                    const video =
+                        document.createElement(
+                            "video"
+                        );
+
+
+                    video.src =
+                        finalURL;
+
+
+                    video.autoplay =
+                        true;
+
+
+                    video.muted =
+                        true;
+
+
+                    video.loop =
+                        true;
+
+
+                    video.playsInline =
+                        true;
+
+
+                    video.preload =
+                        "metadata";
+
+
+                    newsHeroMedia.appendChild(
+                        video
+                    );
+
+
+                    video.play()
+                        .catch(
+                            () => {}
+                        );
+
+                }
+
+                else {
+
+                    const image =
+                        document.createElement(
+                            "img"
+                        );
+
+
+                    image.src =
+                        finalURL;
+
+
+                    image.alt =
+                        "";
+
+
+                    image.loading =
+                        "eager";
+
+
+                    newsHeroMedia.appendChild(
+                        image
+                    );
+
+                }
+
+            }
+
+            catch (error) {
+
+                console.error(
+                    "News hero loading error:",
+                    error
+                );
+
+            }
+
+        }
+
+
+        /* =========================================
+           TRUNCATE TEXT
+        ========================================== */
+
+        function truncateText(
+            value,
+            length
+        ) {
+
+            const text =
+                String(
+                    value ||
+                    ""
+                )
+                .trim();
+
+
+            if (
+                text.length <= length
+            ) {
+
+                return text;
+
+            }
+
+
+            return (
+                text
+                    .slice(
+                        0,
+                        length
+                    )
+                    .trimEnd()
+                +
+                "..."
+            );
+
+        }
+
+
+        /* =========================================
+           NEWS DATE
+        ========================================== */
+
+        function formatNewsDate(
+            value
+        ) {
+
+            if (
+                !value
+            ) {
+
+                return "";
+
+            }
+
+
+            const date =
+                new Date(
+                    value
+                );
+
+
+            if (
+                Number.isNaN(
+                    date.getTime()
+                )
+            ) {
+
+                return "";
+
+            }
+
+
+            return date
+                .toLocaleDateString(
+                    "en-IN",
+                    {
+
+                        day:
+                            "2-digit",
+
+                        month:
+                            "short",
+
+                        year:
+                            "numeric"
+
+                    }
+                )
+                .toUpperCase();
+
+        }
+
+
+        /* =========================================
+           LOAD NEWS
+        ========================================== */
+
+        async function loadNews() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/news`,
+                        {
+
+                            method:
+                                "GET",
+
+                            cache:
+                                "no-store"
+
+                        }
+                    );
+
+
+                if (
+                    !response.ok
+                ) {
+
+                    throw new Error(
+                        `News API returned ${response.status}`
+                    );
+
+                }
+
+
+                const data =
+                    await response.json();
+
+
+                if (
+                    !data ||
+                    !data.success ||
+                    !Array.isArray(
+                        data.news
+                    )
+                ) {
+
+                    throw new Error(
+                        "Invalid news API response."
+                    );
+
+                }
+
+
+                /*
+                    The API already orders news by
+                    created_at DESC, so the newest
+                    item is always first.
+                */
+
+                renderNews(
+                    data.news
+                );
+
+            }
+
+            catch (
+                error
+            ) {
+
+                console.error(
+                    "News loading error:",
+                    error
+                );
+
+
+                if (
+                    newsFeed
+                ) {
+
+                    newsFeed.innerHTML = `
+
+                        <div
+                            class="error-state"
+                        >
+
+                            <strong>
+                                UNABLE TO LOAD NEWS
+                            </strong>
+
+                            <span>
+                                PLEASE TRY AGAIN LATER.
+                            </span>
+
+                        </div>
+
+                    `;
+
+                }
+
+            }
+
+        }
+
+
+        /* =========================================
+           RENDER NEWS
+        ========================================== */
+
+        function renderNews(
+            news
+        ) {
+
+            if (
+                newsCount
+            ) {
+
+                newsCount.textContent =
+                    news.length
+                        .toString()
+                        .padStart(
+                            2,
+                            "0"
+                        );
+
+            }
+
+
+            if (
+                !newsFeed
+            ) {
+
+                return;
+
+            }
+
+
+            if (
+                news.length === 0
+            ) {
+
+                newsFeed.innerHTML = `
+
+                    <div
+                        class="empty-state"
+                    >
+
+                        <strong>
+                            NO NEWS PUBLISHED
+                        </strong>
+
+                        <span>
+                            Published updates
+                            will appear here.
+                        </span>
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+            newsFeed.innerHTML =
+                news
+                    .map(
+                        (
+                            item,
+                            index
+                        ) =>
+                            createNewsItem(
+                                item,
+                                index
+                            )
+                    )
+                    .join(
+                        ""
+                    );
+
+
+            highlightRequestedNews();
+
+        }
+
+
+        /* =========================================
+           CREATE NEWS ITEM
+        ========================================== */
+
+        function createNewsItem(
+            item,
+            index
+        ) {
+
+            const isFeatured =
+                index === 0;
+
+
+            const title =
+                escapeHTML(
+                    item.title ||
+                    "Untitled News"
+                );
+
+
+            const date =
+                formatNewsDate(
+                    item.created_at
+                );
+
+
+            const imageURL =
+                getMediaURL(
+                    item.image_url
+                );
+
+
+            const image =
+                imageURL
+
+                    ?
+
+                    `
+                        <img
+                            src="${escapeHTML(
+                                imageURL
+                            )}"
+                            alt="${title}"
+                            loading="${
+                                isFeatured
+                                    ? "eager"
+                                    : "lazy"
+                            }"
+                        >
+                    `
+
+                    :
+
+                    `
+                        <div
+                            class="news-feed-no-image"
+                        >
+                            SAPPHIRE
+                        </div>
+                    `;
+
+
+            const description =
+                truncateText(
+                    item.description ||
+                    "",
+                    isFeatured
+                        ? 320
+                        : 140
+                );
+
+
+            const externalURL =
+                item.external_url ||
+                "";
+
+
+            const link =
+                externalURL
+
+                    ?
+
+                    `
+                        <a
+                            class="news-feed-link"
+                            href="${escapeHTML(
+                                externalURL
+                            )}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            READ MORE →
+                        </a>
+                    `
+
+                    :
+
+                    "";
+
+
+            const videoURL =
+                getMediaURL(
+                    item.video_url ||
+                    ""
+                );
+
+
+            const videoLink =
+                videoURL
+
+                    ?
+
+                    `
+                        <a
+                            class="news-feed-link news-feed-video-link"
+                            href="${escapeHTML(
+                                videoURL
+                            )}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            ▶ WATCH VIDEO →
+                        </a>
+                    `
+
+                    :
+
+                    "";
+
+
+            return `
+
+                <article
+                    id="news-${item.id}"
+                    class="news-feed-item${
+                        isFeatured
+                            ? " is-featured"
+                            : ""
+                    }"
+                >
+
+
+                    <div
+                        class="news-feed-image"
+                    >
+
+                        ${image}
+
+                    </div>
+
+
+                    <div
+                        class="news-feed-body"
+                    >
+
+
+                        ${
+                            date
+
+                                ?
+
+                                `
+                                    <div
+                                        class="news-feed-date"
+                                    >
+                                        ${escapeHTML(
+                                            date
+                                        )}
+                                    </div>
+                                `
+
+                                :
+
+                                ""
+
+                        }
+
+
+                        <h2
+                            class="news-feed-title"
+                        >
+                            ${title}
+                        </h2>
+
+
+                        ${
+                            description
+
+                                ?
+
+                                `
+                                    <p
+                                        class="news-feed-description"
+                                    >
+                                        ${escapeHTML(
+                                            description
+                                        )}
+                                    </p>
+                                `
+
+                                :
+
+                                ""
+
+                        }
+
+
+                        ${link}
+
+                        ${videoLink}
+
+
+                    </div>
+
+
+                </article>
+
+            `;
+
+        }
+
+
+        /* =========================================
+           HIGHLIGHT REQUESTED NEWS
+        ========================================== */
+
+        /*
+            If this page was opened as:
+
+                news.html?id=12
+
+            scroll to that item and briefly
+            highlight it.
+        */
+
+        function highlightRequestedNews() {
+
+            const params =
+                new URLSearchParams(
+                    window.location.search
+                );
+
+
+            const id =
+                params.get(
+                    "id"
+                );
+
+
+            if (
+                !id
+            ) {
+
+                return;
+
+            }
+
+
+            const target =
+                document.getElementById(
+                    `news-${id}`
+                );
+
+
+            if (
+                !target
+            ) {
+
+                return;
+
+            }
+
+
+            target.scrollIntoView(
+                {
+
+                    behavior:
+                        "smooth",
+
+                    block:
+                        "center"
+
+                }
+            );
+
+
+            target.classList.add(
+                "is-highlighted"
+            );
+
+
+            setTimeout(
+                () => {
+
+                    target.classList.remove(
+                        "is-highlighted"
+                    );
+
+                },
+                2600
+            );
+
+        }
+
+
+        /* =========================================
+           INITIALIZE
+        ========================================== */
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            () => {
+
+                loadPageHeading();
+
+                loadNewsHero();
+
+                loadNews();
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>

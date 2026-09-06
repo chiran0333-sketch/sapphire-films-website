@@ -1,0 +1,1060 @@
+/* =========================
+   FILMS HERO
+========================= */
+
+.films-hero {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: flex-end;
+
+}
+
+
+.films-hero-background {
+
+    position: absolute;
+
+    inset: 0;
+
+}
+
+
+.films-hero-background img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transform: scale(1.08);
+
+}
+
+
+.films-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,0.1),
+            rgba(0,0,0,0.8)
+        );
+
+}
+
+
+.films-hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    padding:
+        160px 40px 45px;
+
+}
+
+
+.films-label {
+
+    font-size: 10px;
+
+    letter-spacing: 2.5px;
+
+    opacity: 0.65;
+
+    margin-bottom: 30px;
+
+}
+
+
+.films-hero h1 {
+
+    font-size:
+        clamp(
+            100px,
+            18vw,
+            280px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.78;
+
+    letter-spacing: -10px;
+
+}
+
+
+.films-hero-bottom {
+
+    margin-top: 100px;
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.3);
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.films-hero-bottom span {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+/* =========================
+   INTRO
+========================= */
+
+.films-intro {
+
+    padding:
+        180px 8vw;
+
+    display: grid;
+
+    grid-template-columns:
+        1.4fr 1fr;
+
+    gap: 10vw;
+
+}
+
+
+.small-label {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+    margin-bottom: 35px;
+
+}
+
+
+.films-intro-heading h2 {
+
+    max-width: 850px;
+
+    font-size:
+        clamp(
+            50px,
+            7vw,
+            105px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.88;
+
+    letter-spacing: -4px;
+
+}
+
+
+.films-intro-text {
+
+    align-self: end;
+
+    max-width: 500px;
+
+}
+
+
+.films-intro-text p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    opacity: 0.65;
+
+}
+
+
+.films-intro-text p + p {
+
+    margin-top: 35px;
+
+}
+
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.featured-film,
+.upcoming-films {
+
+    padding:
+        150px 40px;
+
+}
+
+
+.film-section-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 90px;
+
+}
+
+
+.film-section-heading > div > p {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+    margin-bottom: 20px;
+
+}
+
+
+.film-section-heading h2 {
+
+    font-size:
+        clamp(
+            70px,
+            10vw,
+            150px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.8;
+
+    letter-spacing: -6px;
+
+}
+
+
+.film-section-heading > span {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+}
+
+
+
+/* =========================
+   FEATURED FILM
+========================= */
+
+.featured-film-card {
+
+    position: relative;
+
+    height: 85vh;
+
+    overflow: hidden;
+
+}
+
+
+.featured-film-link {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    color: white;
+
+}
+
+
+.featured-film-image {
+
+    position: absolute;
+
+    inset: 0;
+
+}
+
+
+.featured-film-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transform: scale(1.05);
+
+    transition:
+        transform 1.4s
+        cubic-bezier(0.2,0.7,0.2,1);
+
+}
+
+
+.featured-film-link:hover
+.featured-film-image img {
+
+    transform: scale(1);
+
+}
+
+
+.featured-film-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent 35%,
+            rgba(0,0,0,0.85)
+        );
+
+}
+
+
+.featured-film-content {
+
+    position: absolute;
+
+    z-index: 2;
+
+    left: 40px;
+
+    right: 40px;
+
+    bottom: 40px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+}
+
+
+.featured-film-content p {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.featured-film-content h3 {
+
+    font-size:
+        clamp(
+            70px,
+            13vw,
+            200px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.75;
+
+    letter-spacing: -8px;
+
+}
+
+
+.featured-film-content > span {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    border-bottom:
+        1px solid white;
+
+    padding-bottom: 8px;
+
+}
+
+
+
+/* =========================
+   FILM DETAILS
+========================= */
+
+.film-details {
+
+    padding:
+        180px 8vw;
+
+    display: grid;
+
+    grid-template-columns:
+        1.3fr 1fr;
+
+    gap: 10vw;
+
+    background: #0c0c0c;
+
+}
+
+
+.film-details-heading h2 {
+
+    max-width: 850px;
+
+    font-size:
+        clamp(
+            45px,
+            6vw,
+            90px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.92;
+
+    letter-spacing: -3px;
+
+}
+
+
+.film-details-content {
+
+    align-self: end;
+
+}
+
+
+.film-details-content > p {
+
+    max-width: 520px;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    opacity: 0.65;
+
+    margin-bottom: 70px;
+
+}
+
+
+.film-meta {
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.2);
+
+}
+
+
+.film-meta > div {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding:
+        18px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.2);
+
+}
+
+
+.film-meta span,
+.film-meta strong {
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.film-meta span {
+
+    opacity: 0.5;
+
+}
+
+
+.film-meta strong {
+
+    font-weight: 400;
+
+}
+
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.film-gallery {
+
+    padding: 40px;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 25px;
+
+}
+
+
+.film-gallery-item {
+
+    overflow: hidden;
+
+}
+
+
+.film-gallery-item img {
+
+    width: 100%;
+
+    height: 75vh;
+
+    object-fit: cover;
+
+    transition:
+        transform 1s
+        cubic-bezier(0.2,0.7,0.2,1);
+
+}
+
+
+.film-gallery-item:hover img {
+
+    transform: scale(1.03);
+
+}
+
+
+.film-gallery-large {
+
+    grid-column:
+        span 2;
+
+}
+
+
+.film-gallery-large img {
+
+    height: 90vh;
+
+}
+
+
+
+/* =========================
+   UPCOMING FILMS
+========================= */
+
+.upcoming-film {
+
+    display: grid;
+
+    grid-template-columns:
+        0.2fr 2fr 1fr;
+
+    align-items: center;
+
+    gap: 30px;
+
+    padding:
+        35px 0;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.25);
+
+    transition:
+        padding 0.5s ease;
+
+}
+
+
+.upcoming-film:last-child {
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.25);
+
+}
+
+
+.upcoming-film:hover {
+
+    padding-left: 20px;
+
+}
+
+
+.upcoming-film-number {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+}
+
+
+.upcoming-film-title h3 {
+
+    font-size: 32px;
+
+    font-weight: 400;
+
+    letter-spacing: -1px;
+
+}
+
+
+.upcoming-film-title p {
+
+    margin-top: 8px;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+}
+
+
+.upcoming-film-status {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.upcoming-film-status span {
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    opacity: 0.5;
+
+}
+
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.films-contact {
+
+    min-height: 90vh;
+
+    padding:
+        150px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+.films-contact > p {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+
+    margin-bottom: 30px;
+
+}
+
+
+.films-contact h2 {
+
+    font-size:
+        clamp(
+            80px,
+            12vw,
+            180px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.82;
+
+    letter-spacing: -7px;
+
+}
+
+
+.films-contact a {
+
+    width: fit-content;
+
+    margin-top: 70px;
+
+    padding-bottom: 10px;
+
+    border-bottom:
+        1px solid white;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.films-footer {
+
+    padding:
+        30px 40px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.15);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+
+    .films-hero {
+
+        min-height:
+            80vh;
+
+    }
+
+
+    .films-hero-content {
+
+        padding:
+            140px 20px 30px;
+
+    }
+
+
+    .films-hero h1 {
+
+        font-size:
+            22vw;
+
+        letter-spacing:
+            -5px;
+
+    }
+
+
+    .films-hero-bottom {
+
+        margin-top:
+            60px;
+
+    }
+
+
+    .films-hero-bottom span {
+
+        font-size:
+            7px;
+
+    }
+
+
+    .films-intro {
+
+        padding:
+            100px 20px;
+
+        grid-template-columns:
+            1fr;
+
+        gap: 70px;
+
+    }
+
+
+    .films-intro-heading h2 {
+
+        font-size:
+            13vw;
+
+    }
+
+
+    .films-intro-text p {
+
+        font-size:
+            16px;
+
+    }
+
+
+    .featured-film,
+    .upcoming-films {
+
+        padding:
+            100px 20px;
+
+    }
+
+
+    .film-section-heading {
+
+        margin-bottom:
+            60px;
+
+    }
+
+
+    .film-section-heading h2 {
+
+        font-size:
+            17vw;
+
+    }
+
+
+    .film-section-heading > span {
+
+        font-size:
+            7px;
+
+    }
+
+
+    .featured-film-card {
+
+        height:
+            70vh;
+
+    }
+
+
+    .featured-film-content {
+
+        left:
+            20px;
+
+        right:
+            20px;
+
+        bottom:
+            25px;
+
+    }
+
+
+    .featured-film-content h3 {
+
+        font-size:
+            20vw;
+
+        letter-spacing:
+            -5px;
+
+    }
+
+
+    .featured-film-content > span {
+
+        font-size:
+            8px;
+
+    }
+
+
+    .film-details {
+
+        padding:
+            100px 20px;
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            70px;
+
+    }
+
+
+    .film-details-heading h2 {
+
+        font-size:
+            12vw;
+
+    }
+
+
+    .film-details-content > p {
+
+        font-size:
+            16px;
+
+    }
+
+
+    .film-gallery {
+
+        padding:
+            20px;
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .film-gallery-large {
+
+        grid-column:
+            span 1;
+
+    }
+
+
+    .film-gallery-item img,
+    .film-gallery-large img {
+
+        height:
+            65vh;
+
+    }
+
+
+    .upcoming-film {
+
+        grid-template-columns:
+            30px 1fr;
+
+        gap:
+            15px;
+
+    }
+
+
+    .upcoming-film-status {
+
+        grid-column:
+            2;
+
+        margin-top:
+            10px;
+
+    }
+
+
+    .films-contact {
+
+        min-height:
+            75vh;
+
+        padding:
+            100px 20px;
+
+    }
+
+
+    .films-contact h2 {
+
+        font-size:
+            18vw;
+
+        letter-spacing:
+            -5px;
+
+    }
+
+
+    .films-footer {
+
+        padding:
+            25px 20px;
+
+        font-size:
+            7px;
+
+    }
+
+}
