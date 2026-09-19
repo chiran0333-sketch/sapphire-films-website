@@ -139,6 +139,9 @@ const contentRoutes =
 const socialRoutes =
     require("./routes/social.js");
 
+const contactRoutes =
+    require("./routes/contact.js");
+
 
 /* =========================
    AUTH MIDDLEWARE
@@ -680,6 +683,19 @@ app.use(
     "/api/social",
 
     socialRoutes
+
+);
+
+
+/* =========================
+   CONTACT INFO API
+========================= */
+
+app.use(
+
+    "/api/contact",
+
+    contactRoutes
 
 );
 

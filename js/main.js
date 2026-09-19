@@ -35,6 +35,8 @@ document.addEventListener(
 
         loadSiteContent();
 
+        loadContactInfoGlobal();
+
         loadHomepageNews();
 
         loadHomepageTeam();
@@ -247,6 +249,103 @@ async function loadSiteContent() {
         console.log(
             "Could not load site content."
         );
+    }
+
+}
+
+
+/* =========================================================
+   CONTACT INFO GLOBAL
+========================================================= */
+
+async function loadContactInfoGlobal() {
+
+    try {
+
+        const response =
+            await fetch(
+                `${API_URL}/api/contact`,
+                { cache: "no-store" }
+            );
+
+        if (!response.ok) {
+            return;
+        }
+
+        const data =
+            await response.json();
+
+        if (!data || !data.success || !data.contact) {
+            return;
+        }
+
+        const {
+            general_email,
+            films_email,
+            location,
+            short_location
+        } = data.contact;
+
+        if (general_email) {
+            document.querySelectorAll(
+                '[data-contact="general_email"], #contact-general-email'
+            ).forEach(el => {
+                el.textContent = general_email;
+                if (el.tagName === "A") {
+                    el.href = "mailto:" + general_email;
+                }
+            });
+        }
+
+        if (films_email) {
+            document.querySelectorAll(
+                '[data-contact="films_email"], #contact-films-email'
+            ).forEach(el => {
+                el.textContent = films_email;
+                if (el.tagName === "A") {
+                    el.href = "mailto:" + films_email;
+                }
+            });
+
+            document.querySelectorAll(
+                '[data-contact="cta_email"], #contact-cta-email'
+            ).forEach(el => {
+                if (el.tagName === "A") {
+                    el.href = "mailto:" + films_email;
+                }
+            });
+        }
+
+        if (location) {
+            document.querySelectorAll(
+                '[data-contact="location"], #contact-location-text'
+            ).forEach(el => {
+                const lines =
+                    location.split("\n").map(l => l.trim()).filter(Boolean);
+                if (lines.length > 1) {
+                    el.innerHTML =
+                        lines.map(line => escapeHTML(line)).join("<br>\n");
+                } else {
+                    el.textContent = location;
+                }
+            });
+        }
+
+        const resolvedShortLocation =
+            short_location || (location ? location.split(",")[0].trim() : "");
+
+        if (resolvedShortLocation) {
+            document.querySelectorAll(
+                '[data-contact="short_location"], [data-site-location], #contact-hero-location'
+            ).forEach(el => {
+                el.textContent = resolvedShortLocation;
+            });
+        }
+
+    }
+
+    catch (error) {
+        // Fallback gracefully
     }
 
 }

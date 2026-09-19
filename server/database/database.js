@@ -380,6 +380,24 @@ addColumnIfMissing(
 );
 
 
+/* =========================================================
+   CONTACT INFO TABLE
+   Editable emails and location
+========================================================= */
+
+db.exec(`
+    CREATE TABLE IF NOT EXISTS contact_info (
+
+        key TEXT PRIMARY KEY,
+
+        value TEXT,
+
+        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+
+    );
+`);
+
+
 /* =========================
    DATABASE READY
 ========================= */

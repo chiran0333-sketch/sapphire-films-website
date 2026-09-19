@@ -197,6 +197,13 @@
             </header>
 
 
+            <div class="content-nav-bar">
+                <a href="#content-sections" class="content-nav-btn">PAGE HEADINGS</a>
+                <a href="#contact-info-block" class="content-nav-btn active-tab">CONTACT INFORMATION</a>
+                <a href="#social-links-block" class="content-nav-btn">SOCIAL MEDIA LINKS</a>
+            </div>
+
+
             <p class="content-intro">
                 Edit the text, font size and alignment for the
                 headings and labels shown across the site. Leave
@@ -229,10 +236,111 @@
 
 
             <!-- =====================================
+                 CONTACT INFORMATION
+            ====================================== -->
+
+            <div class="content-social-block" id="contact-info-block">
+
+                <h2>
+                    CONTACT INFORMATION
+                </h2>
+
+                <p class="content-intro">
+                    Edit the contact emails and location details shown on the Contact page
+                    and across the site. Leave any field blank to fall back to the site's default.
+                </p>
+
+
+                <div
+                    id="contact-status"
+                    class="content-status"
+                ></div>
+
+
+                <div class="social-links-grid">
+
+                    <div class="form-field">
+
+                        <label for="contact-general-email">
+                            GENERAL EMAIL
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-general-email"
+                            placeholder="shaikmunavvarhameed@gmail.com"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="contact-films-email">
+                            FILMS ENTERTAINMENT EMAIL
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-films-email"
+                            placeholder="hello@sapphirefilmsentertainment.com"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <div class="form-field contact-field-full">
+
+                        <label for="contact-location">
+                            LOCATION (CONTACT PAGE)
+                        </label>
+
+                        <textarea
+                            id="contact-location"
+                            placeholder="Bengaluru, Karnataka, India"
+                            rows="2"
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="contact-short-location">
+                            SHORT LOCATION (HERO &amp; FOOTER)
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-short-location"
+                            placeholder="BENGALURU / INDIA"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="save-contact-info"
+                    class="primary-button"
+                >
+                    SAVE CONTACT INFORMATION
+                </button>
+
+            </div>
+
+
+
+            <!-- =====================================
                  SOCIAL MEDIA LINKS
             ====================================== -->
 
-            <div class="content-social-block">
+            <div class="content-social-block" id="social-links-block">
 
                 <h2>
                     SOCIAL MEDIA LINKS

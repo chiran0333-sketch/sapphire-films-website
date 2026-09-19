@@ -847,18 +847,231 @@ async function saveSocialLinks() {
 }
 
 
-const saveSocialButton =
+/* =========================================================
+   CONTACT INFORMATION
+========================================================= */
+
+function showContactStatus(message, type = "") {
+
+    const status =
+        document.getElementById(
+            "contact-status"
+        );
+
+
+    if (!status) {
+        return;
+    }
+
+
+    status.textContent = message;
+
+    status.className = "content-status";
+
+
+    if (type) {
+        status.classList.add(type);
+    }
+
+}
+
+
+async function loadContactInfo() {
+
+    try {
+
+        const response =
+            await fetch(
+                `${API_URL}/api/contact`,
+                {
+                    cache: "no-store"
+                }
+            );
+
+
+        if (!response.ok) {
+            return;
+        }
+
+
+        const data =
+            await response.json();
+
+
+        if (!data || !data.success || !data.contact) {
+            return;
+        }
+
+
+        const contact = data.contact;
+
+        const generalInput =
+            document.getElementById("contact-general-email");
+
+        const filmsInput =
+            document.getElementById("contact-films-email");
+
+        const locationInput =
+            document.getElementById("contact-location");
+
+        const shortLocationInput =
+            document.getElementById("contact-short-location");
+
+
+        if (generalInput) {
+            generalInput.value = contact.general_email || "";
+        }
+
+        if (filmsInput) {
+            filmsInput.value = contact.films_email || "";
+        }
+
+        if (locationInput) {
+            locationInput.value = contact.location || "";
+        }
+
+        if (shortLocationInput) {
+            shortLocationInput.value = contact.short_location || "";
+        }
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Load contact info error:",
+            error
+        );
+
+    }
+
+}
+
+
+async function saveContactInfo() {
+
+    const button =
+        document.getElementById(
+            "save-contact-info"
+        );
+
+
+    const generalEmail =
+        document.getElementById("contact-general-email")?.value.trim() || "";
+
+    const filmsEmail =
+        document.getElementById("contact-films-email")?.value.trim() || "";
+
+    const location =
+        document.getElementById("contact-location")?.value.trim() || "";
+
+    const shortLocation =
+        document.getElementById("contact-short-location")?.value.trim() || "";
+
+
+    if (button) {
+
+        button.disabled = true;
+
+        button.textContent = "SAVING...";
+
+    }
+
+
+    showContactStatus(
+        "SAVING CONTACT INFORMATION..."
+    );
+
+
+    try {
+
+        const response =
+            await fetch(
+                `${API_URL}/api/contact`,
+                {
+                    method: "PUT",
+
+                    credentials: "include",
+
+                    headers: {
+                        "Content-Type":
+                            "application/json"
+                    },
+
+                    body: JSON.stringify({
+                        general_email: generalEmail,
+                        films_email: filmsEmail,
+                        location: location,
+                        short_location: shortLocation
+                    })
+                }
+            );
+
+
+        const data =
+            await response.json();
+
+
+        if (!response.ok || !data || !data.success) {
+
+            throw new Error(
+                data?.message ||
+                "Could not save contact information."
+            );
+
+        }
+
+
+        showContactStatus(
+            "CONTACT INFORMATION SAVED SUCCESSFULLY.",
+            "success"
+        );
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Save contact info error:",
+            error
+        );
+
+
+        showContactStatus(
+            error.message,
+            "error"
+        );
+
+    }
+
+    finally {
+
+        if (button) {
+
+            button.disabled = false;
+
+            button.textContent = "SAVE CONTACT INFORMATION";
+
+        }
+
+    }
+
+}
+
+
+const saveContactButton =
     document.getElementById(
-        "save-social-links"
+        "save-contact-info"
     );
 
 
-if (saveSocialButton) {
+if (saveContactButton) {
 
-    saveSocialButton.addEventListener(
+    saveContactButton.addEventListener(
         "click",
-        saveSocialLinks
+        saveContactInfo
     );
+
 }
 
 
@@ -870,4 +1083,7 @@ loadContent();
 
 loadAdminName();
 
+loadContactInfo();
+
 loadSocialLinks();
+
