@@ -34,6 +34,14 @@ const HEADING_SIZES = [
     { value: "clamp(70px, 9vw, 140px)", label: "EXTRA LARGE" }
 ];
 
+const BODY_SIZES = [
+    { value: "", label: "DEFAULT" },
+    { value: "14px", label: "SMALL (14px)" },
+    { value: "17px", label: "MEDIUM (17px)" },
+    { value: "20px", label: "LARGE (20px)" },
+    { value: "24px", label: "EXTRA LARGE (24px)" }
+];
+
 const ALIGNMENTS = [
     { value: "", label: "DEFAULT" },
     { value: "left", label: "LEFT" },
@@ -153,6 +161,38 @@ const CONTENT_FIELDS = [
     },
 
     {
+        group: "ABOUT PAGE",
+        key: "about_lead",
+        label: "Main statement (Lead text)",
+        placeholder: "Sapphire is an independent\nproduction house built around\nstories, images and ideas that\ndeserve to be felt.",
+        type: "heading"
+    },
+
+    {
+        group: "ABOUT PAGE",
+        key: "about_p1",
+        label: "Description (Paragraph 1)",
+        placeholder: "We develop and produce feature films, commercial films and visual campaigns with a strong emphasis on storytelling, cinematic craft and visual identity.",
+        type: "body"
+    },
+
+    {
+        group: "ABOUT PAGE",
+        key: "about_p2",
+        label: "Description (Paragraph 2)",
+        placeholder: "From the first idea to the final frame, Sapphire brings writing, direction, production, cinematography and post together under one creative vision.",
+        type: "body"
+    },
+
+    {
+        group: "ABOUT PAGE",
+        key: "about_cta_heading",
+        label: "Bottom CTA heading",
+        placeholder: "LET'S MAKE\nSOMETHING\nWORTH SEEING.",
+        type: "heading"
+    },
+
+    {
         group: "CONTACT PAGE",
         key: "contact",
         label: "Hero heading",
@@ -231,6 +271,8 @@ function renderSections(content) {
                 const sizeOptions =
                     field.type === "label"
                         ? LABEL_SIZES
+                        : field.type === "body"
+                        ? BODY_SIZES
                         : HEADING_SIZES;
 
 

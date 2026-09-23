@@ -172,10 +172,17 @@ function applyDynamicField(id, field) {
     }
 
 
-    element.innerHTML =
-        lines
-            .map(line => `<span>${escapeHTML(line)}</span>`)
-            .join("");
+    if (element.tagName === "P") {
+        element.innerHTML =
+            lines
+                .map(line => escapeHTML(line))
+                .join("<br>\n");
+    } else {
+        element.innerHTML =
+            lines
+                .map(line => `<span>${escapeHTML(line)}</span>`)
+                .join("");
+    }
 
 
     if (field.fontSize) {
@@ -229,6 +236,10 @@ async function loadSiteContent() {
             "home-news-kicker": content.home_news_kicker,
             "home-news-heading": content.home_news_heading,
             "about-heading": content.about,
+            "about-lead": content.about_lead,
+            "about-p1": content.about_p1,
+            "about-p2": content.about_p2,
+            "about-cta-heading": content.about_cta_heading,
             "contact-heading": content.contact
         };
 
