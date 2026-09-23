@@ -395,9 +395,11 @@ app.use(
 );
 
 
-/* =========================
-   SESSION
-========================= */
+const sessionDir = process.env.DATA_DIR || path.join(__dirname, "database");
+const fs = require("fs");
+if (!fs.existsSync(sessionDir)) {
+    fs.mkdirSync(sessionDir, { recursive: true });
+}
 
 app.use(
 
@@ -409,11 +411,7 @@ app.use(
                 db:
                     "sessions.db",
 
-                dir:
-                    path.join(
-                        __dirname,
-                        "database"
-                    )
+                dir: sessionDir
 
             }),
 
@@ -463,10 +461,9 @@ app.use(
 
     express.static(
 
-        path.join(
-            __dirname,
-            "uploads"
-        ),
+        process.env.DATA_DIR 
+            ? path.join(process.env.DATA_DIR, "uploads")
+            : path.join(__dirname, "uploads"),
 
         {
 

@@ -11,11 +11,17 @@ const path = require("path");
    DATABASE LOCATION
 ========================= */
 
+const fs = require("fs");
+
 const databasePath =
-    path.join(
-        __dirname,
-        "sapphire.db"
-    );
+    process.env.DATA_DIR 
+        ? path.join(process.env.DATA_DIR, "sapphire.db")
+        : path.join(__dirname, "sapphire.db");
+
+const dbDir = path.dirname(databasePath);
+if (!fs.existsSync(dbDir)) {
+    fs.mkdirSync(dbDir, { recursive: true });
+}
 
 
 /* =========================

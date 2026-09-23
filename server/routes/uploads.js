@@ -46,10 +46,9 @@ const db =
 ========================================================= */
 
 const uploadDirectory =
-    path.join(
-        __dirname,
-        "../uploads/projects"
-    );
+    process.env.DATA_DIR
+        ? path.join(process.env.DATA_DIR, "uploads/projects")
+        : path.join(__dirname, "../uploads/projects");
 
 
 
