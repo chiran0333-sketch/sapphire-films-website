@@ -601,3 +601,21 @@
 
 }
 
+/* =========================================
+   VIDEO SLOT CARD
+========================================= */
+
+.content-card-video {
+    display: flex;
+    flex-direction: column;
+}
+
+.content-file-btn:hover {
+    background: #e0e0e0 !important;
+}
+
+.content-video-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

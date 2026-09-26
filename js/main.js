@@ -43,6 +43,8 @@ document.addEventListener(
 
         loadHomepageHeroMedia();
 
+        loadHomeReelMedia();
+
         loadCommercialVisionMedia();
 
         loadAboutContactMedia();
@@ -1270,54 +1272,64 @@ function createContactMaverickCard(
    SITE MEDIA
 ========================================================= */
 
+let siteMediaFetchPromise = null;
+
 async function loadSiteMedia() {
 
-    const response =
-        await fetch(
-            `${API_URL}/api/uploads/site`,
-            {
-
-                method:
-                    "GET",
-
-                cache:
-                    "no-store"
-
-            }
-        );
-
-
-    if (
-        !response.ok
-    ) {
-
-        throw new Error(
-            `Site media API returned ${response.status}`
-        );
-
+    if (siteMediaFetchPromise) {
+        return siteMediaFetchPromise;
     }
 
+    siteMediaFetchPromise = (async () => {
+        const response =
+            await fetch(
+                `${API_URL}/api/uploads/site`,
+                {
 
-    const data =
-        await response.json();
+                    method:
+                        "GET",
 
+                    cache:
+                        "no-store"
 
-    if (
-        !data ||
-        !data.success ||
-        !Array.isArray(
-            data.media
-        )
-    ) {
-
-        throw new Error(
-            "Invalid site media response."
-        );
-
-    }
+                }
+            );
 
 
-    return data.media;
+        if (
+            !response.ok
+        ) {
+
+            throw new Error(
+                `Site media API returned ${response.status}`
+            );
+
+        }
+
+
+        const data =
+            await response.json();
+
+
+        if (
+            !data ||
+            !data.success ||
+            !Array.isArray(
+                data.media
+            )
+        ) {
+
+            throw new Error(
+                "Invalid site media response."
+            );
+
+        }
+
+
+        return data.media;
+    })();
+
+    return siteMediaFetchPromise;
 
 }
 
@@ -1557,10 +1569,24 @@ async function loadHomeReelMedia() {
 
             /*
                 No media set for this slot.
-
-                Leave the existing fallback
-                video untouched.
+                Restore default sapphire-logo.mp4 video if custom media was previously present.
             */
+            if (!container.querySelector("source[src*='sapphire-logo.mp4']")) {
+                container.innerHTML = `
+                    <video
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata"
+                    >
+                        <source
+                            src="assets/videos/sapphire-logo.mp4"
+                            type="video/mp4"
+                        >
+                    </video>
+                `;
+            }
 
             return;
 
@@ -1603,6 +1629,8 @@ async function loadHomeReelMedia() {
             video.muted =
                 true;
 
+            video.defaultMuted =
+                true;
 
             video.loop =
                 true;
@@ -1620,6 +1648,11 @@ async function loadHomeReelMedia() {
                 "aria-hidden",
                 "true"
             );
+
+            video.setAttribute("muted", "");
+            video.setAttribute("playsinline", "");
+            video.setAttribute("autoplay", "");
+            video.setAttribute("loop", "");
 
 
             container.innerHTML =

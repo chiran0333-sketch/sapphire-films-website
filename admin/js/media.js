@@ -508,10 +508,10 @@ async function uploadMediaFile(file) {
     }
 
 
-    if (file.size > 500 * 1024 * 1024) {
+    if (file.size > 2048 * 1024 * 1024) {
 
         throw new Error(
-            "File must be smaller than 500 MB."
+            "File must be smaller than 2 GB."
         );
     }
 

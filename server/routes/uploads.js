@@ -297,6 +297,17 @@ function fileFilter(
    MULTER
 ========================================================= */
 
+const MAX_UPLOAD_SIZE_MB =
+    parseInt(process.env.MAX_UPLOAD_SIZE_MB, 10) || 2048;
+
+const MAX_UPLOAD_SIZE_BYTES =
+    MAX_UPLOAD_SIZE_MB * 1024 * 1024;
+
+const MAX_UPLOAD_SIZE_LABEL =
+    MAX_UPLOAD_SIZE_MB >= 1024
+        ? `${(MAX_UPLOAD_SIZE_MB / 1024).toFixed(MAX_UPLOAD_SIZE_MB % 1024 === 0 ? 0 : 1)} GB`
+        : `${MAX_UPLOAD_SIZE_MB} MB`;
+
 const upload =
     multer({
 
@@ -308,13 +319,11 @@ const upload =
 
             /*
                 Maximum file size:
-                500 MB
+                Configurable via MAX_UPLOAD_SIZE_MB, defaults to 2 GB (2048 MB)
             */
 
             fileSize:
-                500 *
-                1024 *
-                1024
+                MAX_UPLOAD_SIZE_BYTES
 
         }
 
@@ -369,7 +378,7 @@ router.post(
                                     false,
 
                                 message:
-                                    "File is too large. Maximum allowed size is 500 MB."
+                                    `File is too large. Maximum allowed size is ${MAX_UPLOAD_SIZE_LABEL}.`
 
                             });
 

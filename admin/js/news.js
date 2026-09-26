@@ -706,10 +706,10 @@ async function uploadNewsVideo(file) {
     }
 
 
-    if (file.size > 500 * 1024 * 1024) {
+    if (file.size > 2048 * 1024 * 1024) {
 
         throw new Error(
-            "Video must be smaller than 500 MB."
+            "Video must be smaller than 2 GB."
         );
     }
 

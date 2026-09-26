@@ -1892,7 +1892,7 @@ app.use(
    START SERVER
 ========================= */
 
-app.listen(
+const server = app.listen(
 
     PORT,
 
@@ -1961,3 +1961,11 @@ app.listen(
     }
 
 );
+
+/*
+    Extend timeouts for large media/video uploads
+    so connection is not prematurely dropped.
+*/
+server.timeout = 15 * 60 * 1000;
+server.keepAliveTimeout = 65000;
+
