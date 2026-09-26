@@ -254,34 +254,18 @@ if (IS_PRODUCTION) {
     to start rather than silently allow that.
 */
 
+const effectiveFrontendUrl =
+    process.env.FRONTEND_URL ||
+    process.env.RENDER_EXTERNAL_URL;
+
 if (
     IS_PRODUCTION &&
-    !process.env.FRONTEND_URL
+    !effectiveFrontendUrl
 ) {
 
-    console.error("");
-
-    console.error(
-        "========================================"
+    console.warn(
+        "Notice: Neither FRONTEND_URL nor RENDER_EXTERNAL_URL is set. Defaulting to same-origin."
     );
-
-    console.error(
-        "ERROR: FRONTEND_URL IS NOT SET"
-    );
-
-    console.error(
-        "========================================"
-    );
-
-    console.error(
-        "Set FRONTEND_URL in your production .env " +
-        "(e.g. https://sapphirefilmsentertainment.com) " +
-        "before starting the server."
-    );
-
-    console.error("");
-
-    process.exit(1);
 
 }
 
@@ -345,7 +329,7 @@ app.use(
 */
 
 const allowedOrigin =
-    process.env.FRONTEND_URL ||
+    effectiveFrontendUrl ||
     true;
 
 

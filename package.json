@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node server/server.js",
     "dev": "vite",
     "dev:full": "node server/dev.js",
     "build": "vite build",
